@@ -1,0 +1,813 @@
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 646ba06] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 37 insertions(+), 2 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master a5b0a88] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 15 insertions(+), 15 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 16895ba] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 166 insertions(+), 5 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master e34f10a] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 34 insertions(+), 1 deletion(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 12dffed] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master c414f5e] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 8ef6ada] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 4 insertions(+)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 1701bec] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 7 insertions(+)
+Your branch is up to date with 'origin/master'.
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.local.git.out
+	hw6.o
+	hw6_main
+	hw6_main.o
+	hw6_test
+	test_data_files/
+
+nothing added to commit but untracked files present (use "git add" to track)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master c41a594] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 6 insertions(+)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 17553fa] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 35 insertions(+)
+Your branch is up to date with 'origin/master'.
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.local.git.out
+	hw6.o
+	hw6_main
+	hw6_main.o
+	hw6_test
+	test_data_files/
+
+nothing added to commit but untracked files present (use "git add" to track)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master ac5f152] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 72 insertions(+), 29 deletions(-)
+Your branch is up to date with 'origin/master'.
+[master 41b70d2] Submission for homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+Your branch is up to date with 'origin/master'.
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.local.git.out
+	hw6.o
+	hw6_main.o
+
+nothing added to commit but untracked files present (use "git add" to track)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master c73144c] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 49 insertions(+), 22 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 53f3661] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master e4784b7] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 3 insertions(+), 5 deletions(-)
+Your branch is up to date with 'origin/master'.
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.local.git.out
+	hw6.o
+	hw6_main.o
+
+nothing added to commit but untracked files present (use "git add" to track)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master eb6b2d2] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master ce9e967] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 05ef19c] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 9 insertions(+), 4 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 4783a37] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 113 insertions(+), 142 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 580748f] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 4 insertions(+)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master c4ef28d] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 5 insertions(+), 4 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 77e6da8] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 5 insertions(+), 4 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 0138314] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 6 insertions(+), 7 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master d523829] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 8d55c6e] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 67b26e3] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 12 insertions(+), 8 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 4cca19b] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 5 insertions(+), 3 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master cb4b5a2] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 179 insertions(+), 8 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 9239ef2] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 11 insertions(+), 182 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 9c45722] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 93 insertions(+), 4 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 8b47b89] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2 insertions(+), 92 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master dad2a14] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 16 insertions(+), 16 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 09dbb9a] Submission for homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 12 insertions(+), 12 deletions(-)
+Your branch is up to date with 'origin/master'.
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.local.git.out
+	hw6.o
+	hw6_main.o
+
+nothing added to commit but untracked files present (use "git add" to track)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 7df3802] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 140 insertions(+), 2 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 6b14400] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 deletion(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 2764c47] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+), 170 deletions(-)
+Your branch is up to date with 'origin/master'.
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.local.git.out
+	hw6.o
+	hw6_main.o
+	test_data_files_run_1/
+
+nothing added to commit but untracked files present (use "git add" to track)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 89fe05a] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 27 insertions(+), 18 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 92c1749] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+Your branch is up to date with 'origin/master'.
+[master dc9db06] Submission for homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 152b75f] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 10c4520] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 20 insertions(+), 22 deletions(-)
+Your branch is up to date with 'origin/master'.
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.local.git.out
+	hw6.o
+	hw6_main.o
+	test_data_files_run_1/
+
+nothing added to commit but untracked files present (use "git add" to track)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 2a1a722] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 85cdf48] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+M	hw6.c
+Your branch is up to date with 'origin/master'.
+[master 5bab3d6] Commit homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Your branch is up to date with 'origin/master'.
+[master 85ebfe1] Submission for homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+Your branch is up to date with 'origin/master'.
+[master 9378593] Submission for homework hw6
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+

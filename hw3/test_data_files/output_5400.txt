@@ -1,0 +1,69 @@
+Rental History for Adrian Kub:
+Rental 1:
+1982-11-19 to 1983-07-22
+Vehicle: Toyota A-Class - Z5RTEWTPIPHMQWYBZ
+Miles Traveled: 51.57
+Rating: 4.00
+Customer Fee: 20.61
+
+Rental 2:
+1980-10-17 to 1982-01-12
+Vehicle: Bentley Avalon Hybrid - DCGO3KP6923HPWD3K
+Miles Traveled: 6.33
+Rating: 2.00
+Customer Fee: 96.23
+
+Rental 3:
+1982-01-20 to 1983-09-01
+Vehicle: Lamborghini A6 - ZVC9PTHUI8XAQMBWH
+Miles Traveled: 10.21
+Rating: 7.80
+Customer Fee: 41.04
+
+Rental 4:
+1984-04-10 to 1984-11-27
+Vehicle: Bentley CLA - 52WRFAQTGE5WITM00
+Miles Traveled: 75.56
+Rating: 3.20
+Customer Fee: 5.53
+
+Rental 5:
+1983-04-29 to 1984-12-10
+Vehicle: Subaru Civic Type R - 7DDXO00FEV24SFD7Z
+Miles Traveled: 25.72
+Rating: 7.90
+Customer Fee: 1.95
+
+Rental 6:
+1981-03-04 to 1983-09-02
+Vehicle: Honda Camry - 8RRYO6RYG7PTWCBZO
+Miles Traveled: 58.87
+Rating: 3.40
+Customer Fee: 58.45
+
+Rental 7:
+1982-10-20 to 1983-01-22
+Vehicle: Porsche Charger - 2KEUIFWJ4H0SJQQI4
+Miles Traveled: 8.85
+Rating: 5.10
+Customer Fee: 29.62
+
+Rental 8:
+1980-08-07 to 1981-02-07
+Vehicle: Volvo Accent - LZYGDKE9983B0K2E9
+Miles Traveled: 59.38
+Rating: 5.50
+Customer Fee: 69.97
+
+Rental 9:
+1980-08-26 to 1984-05-16
+Vehicle: Bentley CLA - 52WRFAQTGE5WITM00
+Miles Traveled: 23.82
+Rating: 4.60
+Customer Fee: 32.60
+
+Overall Summary:
+Total Rentals: 9
+Total Miles Traveled: 320.31
+Total Customer Fees: 356.00
+Most Commonly Rented Vehicle: Bentley CLA

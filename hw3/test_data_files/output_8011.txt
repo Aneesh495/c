@@ -1,0 +1,83 @@
+Rental History for Scott Streich:
+Rental 1:
+1983-07-27 to 1984-08-21
+Vehicle: Volvo Arteon - 2CHPCHBM42OYVBKP2
+Miles Traveled: 92.43
+Rating: 6.20
+Customer Fee: 21.36
+
+Rental 2:
+1982-11-03 to 1983-12-20
+Vehicle: GMC A7 - P3RMLKI2B930P0OG5
+Miles Traveled: 17.51
+Rating: 8.70
+Customer Fee: 28.52
+
+Rental 3:
+1984-01-29 to 1984-07-06
+Vehicle: Audi Bronco - H9CIVS0A6SE9XYOJ9
+Miles Traveled: 30.62
+Rating: 6.70
+Customer Fee: 35.08
+
+Rental 4:
+1982-12-19 to 1984-02-18
+Vehicle: GMC A5 - WQ6PRSWZBV41H6VML
+Miles Traveled: 68.78
+Rating: 1.50
+Customer Fee: 9.88
+
+Rental 5:
+1980-10-27 to 1983-03-19
+Vehicle: Subaru Bolt EUV - L31BZI3FJTOWTRZK3
+Miles Traveled: 55.72
+Rating: 1.10
+Customer Fee: 45.72
+
+Rental 6:
+1981-02-21 to 1981-08-12
+Vehicle: Subaru Avalon Hybrid - FI2YAR9FOM8PLQPBE
+Miles Traveled: 3.95
+Rating: 5.20
+Customer Fee: 96.29
+
+Rental 7:
+1982-05-25 to 1984-01-06
+Vehicle: Porsche Acadia - YJ1TFEQZMACP9G67D
+Miles Traveled: 79.34
+Rating: 7.30
+Customer Fee: 91.78
+
+Rental 8:
+1980-08-26 to 1983-10-01
+Vehicle: GMC A7 - P3RMLKI2B930P0OG5
+Miles Traveled: 44.31
+Rating: 3.70
+Customer Fee: 49.25
+
+Rental 9:
+1982-12-29 to 1984-01-10
+Vehicle: Audi Bronco - H9CIVS0A6SE9XYOJ9
+Miles Traveled: 9.86
+Rating: 6.60
+Customer Fee: 84.64
+
+Rental 10:
+1981-12-23 to 1984-01-30
+Vehicle: Subaru Bolt EUV - L31BZI3FJTOWTRZK3
+Miles Traveled: 28.45
+Rating: 6.30
+Customer Fee: 78.15
+
+Rental 11:
+1982-02-05 to 1982-06-21
+Vehicle: Subaru Avalon Hybrid - FI2YAR9FOM8PLQPBE
+Miles Traveled: 61.13
+Rating: 8.00
+Customer Fee: 31.72
+
+Overall Summary:
+Total Rentals: 11
+Total Miles Traveled: 492.10
+Total Customer Fees: 572.39
+Most Commonly Rented Vehicle: GMC A7

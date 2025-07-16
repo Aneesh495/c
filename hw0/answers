@@ -1,0 +1,24 @@
+Question 1:
+/homes/cs240/public
+cp "style sample.c" ~/cs240/hw0/
+cp "style sample.h" ~/cs240/hw0/
+
+Question 2:
+~/cs240/
+  hw0/
+    another_file
+    answers
+    my_file
+    my_file2
+    style_sample.c
+    style_sample.h
+
+Question 3:
+a) An absolute path would specify the full directory structure right from the root directory to the target file/directory. An absolute path usually starts with a /
+b) A relative path only specifies the location of a file/directory relative to the current directory you are on. A relative path does NOT start with a /
+
+Question 4:
+ cp ~/cs240/hw0-old/answers ~/cs240/hw0/
+ cp ~/cs240/hw0-old/hello.c ~/cs240/hw0/
+ cp ~/cs240/hw0-old/hello.h ~/cs240/hw0/
+/homes/parthas6/cs240/hw0

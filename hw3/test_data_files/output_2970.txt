@@ -1,0 +1,132 @@
+Rental History for Kerry Lueilwitz:
+Rental 1:
+1980-08-06 to 1981-10-01
+Vehicle: Kia A6 allroad - HL0FG9W9HF8CZQWIK
+Miles Traveled: 14.02
+Rating: 8.00
+Customer Fee: 2.71
+
+Rental 2:
+1982-04-10 to 1984-08-06
+Vehicle: Toyota A-Class - JG3VRT59ZE81Q9QLT
+Miles Traveled: 58.19
+Rating: 9.50
+Customer Fee: 56.44
+
+Rental 3:
+1980-10-20 to 1981-05-10
+Vehicle: Lincoln CLA - ZAB2TIIXG49P70S88
+Miles Traveled: 74.00
+Rating: 4.40
+Customer Fee: 93.54
+
+Rental 4:
+1980-09-03 to 1980-11-05
+Vehicle: Kia A6 allroad - HL0FG9W9HF8CZQWIK
+Miles Traveled: 70.67
+Rating: 1.00
+Customer Fee: 15.69
+
+Rental 5:
+1980-01-06 to 1984-11-22
+Vehicle: Lamborghini Accord - HXJ3SXMJG9Y9O04GE
+Miles Traveled: 36.35
+Rating: 6.30
+Customer Fee: 67.98
+
+Rental 6:
+1980-04-01 to 1982-10-02
+Vehicle: Toyota A-Class - JG3VRT59ZE81Q9QLT
+Miles Traveled: 60.38
+Rating: 0.00
+Customer Fee: 4.34
+
+Rental 7:
+1980-03-22 to 1982-12-04
+Vehicle: Kia A6 allroad - HL0FG9W9HF8CZQWIK
+Miles Traveled: 83.55
+Rating: 0.60
+Customer Fee: 72.89
+
+Rental 8:
+1980-06-11 to 1982-04-28
+Vehicle: Dodge Charger - T7C767PLPWM874DIQ
+Miles Traveled: 43.34
+Rating: 7.90
+Customer Fee: 73.17
+
+Rental 9:
+1980-05-12 to 1981-10-28
+Vehicle: Volvo Cayenne Coupe - F8QGAL1ITFMDE96WW
+Miles Traveled: 97.34
+Rating: 0.10
+Customer Fee: 60.47
+
+Rental 10:
+1982-02-28 to 1984-03-07
+Vehicle: Kia A6 - 6HUHUSPEFWTEYQV91
+Miles Traveled: 95.03
+Rating: 0.70
+Customer Fee: 16.84
+
+Rental 11:
+1980-11-22 to 1982-08-01
+Vehicle: Kia Accent - 71YBS4OV7YGEHTBV3
+Miles Traveled: 14.85
+Rating: 7.80
+Customer Fee: 87.15
+
+Rental 12:
+1982-12-02 to 1984-09-03
+Vehicle: Subaru Cherokee - IDA2Z9SGWV27L8P7T
+Miles Traveled: 13.86
+Rating: 3.40
+Customer Fee: 56.82
+
+Rental 13:
+1983-06-10 to 1983-12-17
+Vehicle: Toyota A-Class - JG3VRT59ZE81Q9QLT
+Miles Traveled: 26.00
+Rating: 2.10
+Customer Fee: 53.83
+
+Rental 14:
+1982-05-12 to 1984-02-06
+Vehicle: Kia A6 - 6HUHUSPEFWTEYQV91
+Miles Traveled: 64.80
+Rating: 1.80
+Customer Fee: 98.66
+
+Rental 15:
+1980-02-29 to 1984-10-01
+Vehicle: Kia A6 - 6HUHUSPEFWTEYQV91
+Miles Traveled: 44.69
+Rating: 1.40
+Customer Fee: 52.38
+
+Rental 16:
+1980-11-08 to 1982-04-13
+Vehicle: Hyundai Atlas Cross Sport - LFR3QKPC5KGZTJ8PS
+Miles Traveled: 49.04
+Rating: 3.20
+Customer Fee: 26.31
+
+Rental 17:
+1980-06-06 to 1983-03-05
+Vehicle: Nissan Atlas Cross Sport - KPFGVW2B2U1PZFHF3
+Miles Traveled: 21.49
+Rating: 3.20
+Customer Fee: 88.11
+
+Rental 18:
+1982-11-01 to 1984-04-09
+Vehicle: Dodge Charger - T7C767PLPWM874DIQ
+Miles Traveled: 67.03
+Rating: 4.00
+Customer Fee: 19.04
+
+Overall Summary:
+Total Rentals: 18
+Total Miles Traveled: 934.63
+Total Customer Fees: 946.37
+Most Commonly Rented Vehicle: Kia A6 allroad

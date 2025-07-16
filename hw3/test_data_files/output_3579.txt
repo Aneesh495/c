@@ -1,0 +1,55 @@
+Rental History for Agnes Stanton:
+Rental 1:
+1980-03-16 to 1981-11-17
+Vehicle: Audi Ascent - WOODFZ01OWB5RV67O
+Miles Traveled: 12.69
+Rating: 1.40
+Customer Fee: 66.61
+
+Rental 2:
+1981-01-13 to 1982-01-29
+Vehicle: Bentley Clarity Plug-in Hybrid - 6D4X3M0L595PU045E
+Miles Traveled: 49.19
+Rating: 0.60
+Customer Fee: 49.87
+
+Rental 3:
+1982-12-23 to 1983-02-15
+Vehicle: Subaru Civic - 9CJOYQXOB279RZULH
+Miles Traveled: 89.71
+Rating: 0.70
+Customer Fee: 98.86
+
+Rental 4:
+1981-03-11 to 1982-10-18
+Vehicle: Lamborghini A3 - RSUBQQBU3M70LUZM2
+Miles Traveled: 42.79
+Rating: 2.10
+Customer Fee: 86.65
+
+Rental 5:
+1980-09-28 to 1981-02-19
+Vehicle: Volvo Altima - OQ08R4EU0XE8UQ0S9
+Miles Traveled: 11.56
+Rating: 2.60
+Customer Fee: 27.29
+
+Rental 6:
+1980-02-22 to 1983-08-05
+Vehicle: Audi Blazer - FLIJPRBPR25UIX8A2
+Miles Traveled: 25.11
+Rating: 8.60
+Customer Fee: 4.30
+
+Rental 7:
+1982-04-27 to 1984-06-08
+Vehicle: Subaru Civic - 9CJOYQXOB279RZULH
+Miles Traveled: 16.86
+Rating: 4.00
+Customer Fee: 80.29
+
+Overall Summary:
+Total Rentals: 7
+Total Miles Traveled: 247.91
+Total Customer Fees: 413.87
+Most Commonly Rented Vehicle: Subaru Civic

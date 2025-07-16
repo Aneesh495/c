@@ -1,0 +1,90 @@
+Rental History for Kathryn Parker:
+Rental 1:
+1981-06-01 to 1984-10-29
+Vehicle: Lincoln A4 allroad - HQI8W9O1BHZZ36LP1
+Miles Traveled: 10.08
+Rating: 6.80
+Customer Fee: 80.85
+
+Rental 2:
+1980-07-16 to 1984-05-28
+Vehicle: Lincoln Camry Hybrid - I1KZL3H2ERIYJQV62
+Miles Traveled: 52.02
+Rating: 7.30
+Customer Fee: 84.65
+
+Rental 3:
+1983-08-20 to 1984-08-16
+Vehicle: Chevrolet A4 - YEH0ELBY66D50MZDH
+Miles Traveled: 93.55
+Rating: 4.60
+Customer Fee: 78.09
+
+Rental 4:
+1981-10-17 to 1984-10-17
+Vehicle: Subaru C-Class - 2H65FX6B1V4AA6XMK
+Miles Traveled: 75.92
+Rating: 8.00
+Customer Fee: 55.72
+
+Rental 5:
+1982-06-05 to 1984-12-23
+Vehicle: Honda A5 - XEJ625P1451E96Y8W
+Miles Traveled: 44.80
+Rating: 5.30
+Customer Fee: 87.98
+
+Rental 6:
+1980-08-06 to 1984-11-02
+Vehicle: Chevrolet Canyon Extended Cab - TX4Y5EC7SWJDLU3AY
+Miles Traveled: 78.26
+Rating: 9.80
+Customer Fee: 89.32
+
+Rental 7:
+1980-03-12 to 1983-01-22
+Vehicle: Chevrolet Canyon Extended Cab - TX4Y5EC7SWJDLU3AY
+Miles Traveled: 51.90
+Rating: 6.60
+Customer Fee: 18.60
+
+Rental 8:
+1981-12-06 to 1982-12-10
+Vehicle: Bentley CLA - 3M3990Y9TCIED9RYT
+Miles Traveled: 68.41
+Rating: 7.80
+Customer Fee: 70.13
+
+Rental 9:
+1981-06-09 to 1982-01-29
+Vehicle: Lincoln A4 allroad - HQI8W9O1BHZZ36LP1
+Miles Traveled: 52.62
+Rating: 1.80
+Customer Fee: 59.00
+
+Rental 10:
+1981-05-23 to 1982-02-06
+Vehicle: Lincoln Camry Hybrid - I1KZL3H2ERIYJQV62
+Miles Traveled: 51.85
+Rating: 6.90
+Customer Fee: 46.22
+
+Rental 11:
+1982-01-05 to 1983-05-16
+Vehicle: Volvo Civic - 27JDEIRP6DL66XVU0
+Miles Traveled: 68.07
+Rating: 9.00
+Customer Fee: 20.99
+
+Rental 12:
+1983-03-24 to 1983-06-19
+Vehicle: Porsche Atlas Cross Sport - VAZLIVYZUTOKY8AZW
+Miles Traveled: 55.90
+Rating: 8.80
+Customer Fee: 45.94
+
+Overall Summary:
+Total Rentals: 12
+Total Miles Traveled: 703.38
+Total Customer Fees: 737.49
+Most Commonly Rented Vehicle: Lincoln A4 allroad

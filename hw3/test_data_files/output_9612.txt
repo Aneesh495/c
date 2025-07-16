@@ -1,0 +1,76 @@
+Rental History for Neal Boyle:
+Rental 1:
+1982-07-24 to 1982-10-15
+Vehicle: Bentley Canyon Extended Cab - 4ZV2FQLMQ3ZYKMAI5
+Miles Traveled: 84.27
+Rating: 6.50
+Customer Fee: 93.10
+
+Rental 2:
+1982-08-29 to 1984-12-17
+Vehicle: Mercedes-Benz Camaro - ZUVL7VUDFKLBDSXW5
+Miles Traveled: 5.44
+Rating: 9.40
+Customer Fee: 41.78
+
+Rental 3:
+1981-10-10 to 1982-09-05
+Vehicle: Chevrolet Canyon Extended Cab - QPV5W22V3HZMFDQ6V
+Miles Traveled: 39.33
+Rating: 7.80
+Customer Fee: 1.30
+
+Rental 4:
+1983-06-26 to 1984-03-08
+Vehicle: Porsche Cayenne - MIIP4URJBXEUHAHJ5
+Miles Traveled: 0.92
+Rating: 9.00
+Customer Fee: 45.01
+
+Rental 5:
+1980-07-02 to 1982-04-13
+Vehicle: Honda Clarity Fuel Cell - TIUYCS9LBA9K161IE
+Miles Traveled: 37.91
+Rating: 7.40
+Customer Fee: 79.03
+
+Rental 6:
+1980-01-27 to 1984-08-16
+Vehicle: Volkswagen Acadia - 42Y21BR7HLUM9BM8C
+Miles Traveled: 35.76
+Rating: 9.70
+Customer Fee: 82.63
+
+Rental 7:
+1980-06-20 to 1981-05-21
+Vehicle: Hyundai Ariya - HFYMWSHGC01J1CTT0
+Miles Traveled: 49.49
+Rating: 7.10
+Customer Fee: 7.77
+
+Rental 8:
+1980-10-15 to 1981-09-05
+Vehicle: Porsche Cayenne - MIIP4URJBXEUHAHJ5
+Miles Traveled: 64.74
+Rating: 0.70
+Customer Fee: 81.99
+
+Rental 9:
+1980-09-06 to 1982-09-23
+Vehicle: Bentley Arteon - 4XQ09B0GCIEBKKIMA
+Miles Traveled: 65.46
+Rating: 1.10
+Customer Fee: 70.23
+
+Rental 10:
+1981-01-20 to 1983-01-27
+Vehicle: Lamborghini Bronco - HVCE1E27XKXQC1V6S
+Miles Traveled: 58.35
+Rating: 6.60
+Customer Fee: 23.61
+
+Overall Summary:
+Total Rentals: 10
+Total Miles Traveled: 441.67
+Total Customer Fees: 526.45
+Most Commonly Rented Vehicle: Porsche Cayenne

@@ -1,0 +1,97 @@
+Rental History for Ella Fadel:
+Rental 1:
+1982-07-16 to 1984-08-14
+Vehicle: Bentley A-Class - OO5PX6OH3VDPUUBR0
+Miles Traveled: 38.63
+Rating: 8.00
+Customer Fee: 20.49
+
+Rental 2:
+1981-02-02 to 1984-04-13
+Vehicle: Volkswagen Canyon Crew Cab - 02894J5EXR38926M2
+Miles Traveled: 64.01
+Rating: 8.00
+Customer Fee: 93.61
+
+Rental 3:
+1980-09-13 to 1984-05-28
+Vehicle: Porsche Blazer - S2VR5R3VS3AXK8M0V
+Miles Traveled: 7.39
+Rating: 8.40
+Customer Fee: 50.84
+
+Rental 4:
+1981-07-19 to 1982-05-07
+Vehicle: Kia A7 - 010U2ML85YWEA8ZXV
+Miles Traveled: 38.69
+Rating: 7.30
+Customer Fee: 23.31
+
+Rental 5:
+1982-01-22 to 1982-09-19
+Vehicle: Subaru Canyon Extended Cab - H5GOFKCLGWZ1DAPMU
+Miles Traveled: 6.90
+Rating: 3.60
+Customer Fee: 54.12
+
+Rental 6:
+1981-01-03 to 1983-07-04
+Vehicle: Bentley Camry - 8M0VXL7H0Z2VBIW39
+Miles Traveled: 7.56
+Rating: 3.50
+Customer Fee: 45.52
+
+Rental 7:
+1982-05-30 to 1984-02-06
+Vehicle: Volvo Cadenza - 03ZBULWLZSIYC720L
+Miles Traveled: 76.64
+Rating: 8.70
+Customer Fee: 18.37
+
+Rental 8:
+1981-10-03 to 1984-09-12
+Vehicle: Bentley Camry - 8M0VXL7H0Z2VBIW39
+Miles Traveled: 98.30
+Rating: 5.10
+Customer Fee: 34.61
+
+Rental 9:
+1981-08-17 to 1983-06-14
+Vehicle: Porsche Blazer - S2VR5R3VS3AXK8M0V
+Miles Traveled: 71.10
+Rating: 3.60
+Customer Fee: 31.26
+
+Rental 10:
+1981-01-24 to 1981-03-22
+Vehicle: Kia A7 - 010U2ML85YWEA8ZXV
+Miles Traveled: 99.52
+Rating: 6.80
+Customer Fee: 69.46
+
+Rental 11:
+1981-04-16 to 1981-08-01
+Vehicle: Kia A7 - 010U2ML85YWEA8ZXV
+Miles Traveled: 46.43
+Rating: 1.70
+Customer Fee: 36.41
+
+Rental 12:
+1981-10-06 to 1982-07-18
+Vehicle: Bentley A-Class - OO5PX6OH3VDPUUBR0
+Miles Traveled: 19.35
+Rating: 8.70
+Customer Fee: 73.64
+
+Rental 13:
+1982-01-15 to 1984-08-11
+Vehicle: Kia A8 - 1VI28WZ1M7HLY7ZVU
+Miles Traveled: 18.88
+Rating: 2.60
+Customer Fee: 51.53
+
+Overall Summary:
+Total Rentals: 13
+Total Miles Traveled: 593.40
+Total Customer Fees: 603.17
+Most Commonly Rented Vehicle: Kia A7

@@ -1,0 +1,77 @@
+Rental History for Angela Lueilwitz:
+
+Rental 1:
+1980-03-09 to 1980-11-08
+Vehicle: Audi Ariya - ZTOO61DXR2MAOKT66
+Miles Traveled: 92.48
+Rating: 7.60
+Customer Fee: 86.56
+
+Rental 2:
+1980-08-24 to 1981-07-20
+Vehicle: Chevrolet A5 - IG7OF3B9OVWKTC9FJ
+Miles Traveled: 8.13
+Rating: 3.20
+Customer Fee: 49.21
+
+Rental 3:
+1980-02-02 to 1983-03-11
+Vehicle: Lincoln Canyon Extended Cab - Q85OQ5GEHTA239UY4
+Miles Traveled: 57.06
+Rating: 4.90
+Customer Fee: 88.05
+
+Rental 4:
+1982-11-24 to 1983-10-01
+Vehicle: Lincoln Canyon Extended Cab - Q85OQ5GEHTA239UY4
+Miles Traveled: 30.10
+Rating: 7.40
+Customer Fee: 81.33
+
+Rental 5:
+1980-06-21 to 1984-01-21
+Vehicle: Ford Ariya - 8GS5CDM8V5X8WSWUJ
+Miles Traveled: 47.48
+Rating: 3.60
+Customer Fee: 99.44
+
+Rental 6:
+1981-11-30 to 1983-07-17
+Vehicle: Volvo BRZ - MH7O347FQZHZ2VDH8
+Miles Traveled: 80.47
+Rating: 3.90
+Customer Fee: 99.61
+
+Rental 7:
+1983-07-11 to 1983-09-30
+Vehicle: Honda Civic Type R - 1757X0J9SF95M5US0
+Miles Traveled: 63.37
+Rating: 9.70
+Customer Fee: 76.60
+
+Rental 8:
+1983-02-14 to 1983-04-03
+Vehicle: Kia Bolt EUV - KOWJ20CB8XC78H03L
+Miles Traveled: 3.60
+Rating: 7.10
+Customer Fee: 14.90
+
+Rental 9:
+1980-05-03 to 1982-07-29
+Vehicle: Dodge C-Class - Q5SH392BKYZMUUIG6
+Miles Traveled: 81.04
+Rating: 9.00
+Customer Fee: 26.70
+
+Rental 10:
+1982-06-07 to 1983-05-16
+Vehicle: Audi Accord Hybrid - 7COPEL7OPOX54OFOL
+Miles Traveled: 10.43
+Rating: 2.80
+Customer Fee: 8.09
+
+Overall Summary:
+Total Rentals: 10
+Total Miles Traveled: 474.16
+Total Customer Fees: 630.49
+Most Commonly Rented Vehicle: Lincoln Canyon Extended Cab

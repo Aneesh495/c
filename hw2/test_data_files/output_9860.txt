@@ -1,0 +1,13 @@
+Lab: ms9kzdm06a4o7182tw
+Start date: 2013-04-07
+End date: 2019-05-01
+Total logins: 4
+Total CPU usage (hours): 2.85
+Average CPU usage per login (minutes): 42.73
+Processes executed: 22326
+Efficiency score: -1745437.29
+Programs used:
+dh_installwm
+llvm-config-10
+batch
+gsbj

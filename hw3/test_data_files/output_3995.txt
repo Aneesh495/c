@@ -1,0 +1,118 @@
+Rental History for Isaac Hudson-Luettgen:
+Rental 1:
+1982-08-28 to 1984-05-17
+Vehicle: Lamborghini A4 allroad - 4803SBZKV33PCOSPZ
+Miles Traveled: 97.53
+Rating: 6.60
+Customer Fee: 80.18
+
+Rental 2:
+1980-04-24 to 1980-12-19
+Vehicle: Subaru Civic Type R - A14RJRXE4663I9MO8
+Miles Traveled: 97.57
+Rating: 6.50
+Customer Fee: 91.35
+
+Rental 3:
+1980-05-14 to 1984-08-21
+Vehicle: Volvo Accord Hybrid - OWH6HPOLOUHUWS398
+Miles Traveled: 82.19
+Rating: 9.70
+Customer Fee: 56.34
+
+Rental 4:
+1980-11-28 to 1984-03-18
+Vehicle: Kia Atlas Cross Sport - GL4ZSO2PASM5RHKH6
+Miles Traveled: 19.16
+Rating: 3.80
+Customer Fee: 4.63
+
+Rental 5:
+1981-08-30 to 1984-08-20
+Vehicle: GMC Accord - TD60AS3XQHUO194TW
+Miles Traveled: 11.34
+Rating: 0.00
+Customer Fee: 46.66
+
+Rental 6:
+1980-03-28 to 1984-08-29
+Vehicle: Kia Atlas Cross Sport - GL4ZSO2PASM5RHKH6
+Miles Traveled: 96.77
+Rating: 7.20
+Customer Fee: 1.91
+
+Rental 7:
+1980-03-25 to 1983-07-06
+Vehicle: Subaru Civic Type R - A14RJRXE4663I9MO8
+Miles Traveled: 17.51
+Rating: 7.00
+Customer Fee: 11.10
+
+Rental 8:
+1982-12-27 to 1984-05-19
+Vehicle: GMC Accord - TD60AS3XQHUO194TW
+Miles Traveled: 39.19
+Rating: 4.30
+Customer Fee: 50.60
+
+Rental 9:
+1980-02-21 to 1980-09-29
+Vehicle: Jeep Camaro - URTYB8XYR0XRZ36LV
+Miles Traveled: 63.23
+Rating: 0.90
+Customer Fee: 23.13
+
+Rental 10:
+1980-11-02 to 1984-01-04
+Vehicle: GMC Accord - TD60AS3XQHUO194TW
+Miles Traveled: 20.17
+Rating: 8.10
+Customer Fee: 3.45
+
+Rental 11:
+1984-01-12 to 1984-07-11
+Vehicle: Mercedes-Benz Blazer - 0BDVF9OX6QDOEICWX
+Miles Traveled: 0.04
+Rating: 4.80
+Customer Fee: 86.68
+
+Rental 12:
+1980-05-28 to 1981-07-29
+Vehicle: Mercedes-Benz Blazer - 0BDVF9OX6QDOEICWX
+Miles Traveled: 78.54
+Rating: 7.00
+Customer Fee: 49.76
+
+Rental 13:
+1980-08-04 to 1983-02-03
+Vehicle: Porsche Canyon Crew Cab - 5KW2A008ABQ1DG8MC
+Miles Traveled: 80.57
+Rating: 4.30
+Customer Fee: 93.97
+
+Rental 14:
+1980-04-08 to 1980-10-06
+Vehicle: Lamborghini Bolt EV - 4QY5V6SFCK6281B68
+Miles Traveled: 80.76
+Rating: 3.30
+Customer Fee: 34.96
+
+Rental 15:
+1982-07-17 to 1984-08-20
+Vehicle: Subaru Civic Type R - A14RJRXE4663I9MO8
+Miles Traveled: 3.60
+Rating: 6.60
+Customer Fee: 42.33
+
+Rental 16:
+1982-05-20 to 1984-06-11
+Vehicle: Kia Atlas Cross Sport - GL4ZSO2PASM5RHKH6
+Miles Traveled: 84.56
+Rating: 8.90
+Customer Fee: 63.71
+
+Overall Summary:
+Total Rentals: 16
+Total Miles Traveled: 872.73
+Total Customer Fees: 740.76
+Most Commonly Rented Vehicle: Subaru Civic Type R

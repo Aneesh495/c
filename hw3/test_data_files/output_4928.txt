@@ -1,0 +1,83 @@
+Rental History for Spencer Koelpin:
+Rental 1:
+1981-08-30 to 1984-11-28
+Vehicle: Audi Bronco Sport - QRHYKV8563QC888GR
+Miles Traveled: 99.59
+Rating: 5.30
+Customer Fee: 34.10
+
+Rental 2:
+1981-08-13 to 1983-05-13
+Vehicle: Ford A6 allroad - AT8211K2HC5H7L1D4
+Miles Traveled: 94.06
+Rating: 4.60
+Customer Fee: 67.86
+
+Rental 3:
+1980-06-16 to 1981-10-03
+Vehicle: Porsche A5 - 8EB850MJHSI5SRO5B
+Miles Traveled: 53.16
+Rating: 5.90
+Customer Fee: 62.39
+
+Rental 4:
+1981-05-08 to 1981-08-10
+Vehicle: Dodge Canyon Crew Cab - G4ETIT85G5EWKRUFR
+Miles Traveled: 69.77
+Rating: 8.60
+Customer Fee: 45.98
+
+Rental 5:
+1981-12-06 to 1984-02-08
+Vehicle: Lincoln Atlas - C9SFES5E8S059BD3A
+Miles Traveled: 30.91
+Rating: 3.30
+Customer Fee: 28.75
+
+Rental 6:
+1980-01-30 to 1980-12-10
+Vehicle: Ford A6 allroad - AT8211K2HC5H7L1D4
+Miles Traveled: 3.89
+Rating: 4.00
+Customer Fee: 58.94
+
+Rental 7:
+1981-07-12 to 1982-03-07
+Vehicle: Dodge Canyon Crew Cab - G4ETIT85G5EWKRUFR
+Miles Traveled: 81.33
+Rating: 0.60
+Customer Fee: 51.19
+
+Rental 8:
+1981-07-27 to 1983-02-26
+Vehicle: Lincoln Atlas - C9SFES5E8S059BD3A
+Miles Traveled: 9.80
+Rating: 3.50
+Customer Fee: 17.77
+
+Rental 9:
+1981-04-29 to 1983-10-07
+Vehicle: Porsche A5 - 8EB850MJHSI5SRO5B
+Miles Traveled: 51.25
+Rating: 0.20
+Customer Fee: 11.63
+
+Rental 10:
+1982-02-01 to 1982-10-05
+Vehicle: Lamborghini Bolt EUV - CEL960Y7D7BMGTB8T
+Miles Traveled: 30.72
+Rating: 2.50
+Customer Fee: 89.87
+
+Rental 11:
+1980-01-28 to 1980-05-18
+Vehicle: Nissan Cayenne - M46KGKRGD4CORRF6U
+Miles Traveled: 51.45
+Rating: 6.30
+Customer Fee: 73.06
+
+Overall Summary:
+Total Rentals: 11
+Total Miles Traveled: 575.93
+Total Customer Fees: 541.54
+Most Commonly Rented Vehicle: Ford A6 allroad

@@ -1,0 +1,76 @@
+Rental History for Vicki Hauck:
+Rental 1:
+1980-10-25 to 1981-11-19
+Vehicle: Porsche Atlas Cross Sport - M9ZXP2MRLJ02XDUU9
+Miles Traveled: 39.56
+Rating: 1.80
+Customer Fee: 27.90
+
+Rental 2:
+1982-10-14 to 1984-03-09
+Vehicle: Jeep Charger - 68E7MYMU6VOM305PR
+Miles Traveled: 58.31
+Rating: 5.00
+Customer Fee: 36.56
+
+Rental 3:
+1981-04-10 to 1984-02-15
+Vehicle: Porsche Atlas Cross Sport - M9ZXP2MRLJ02XDUU9
+Miles Traveled: 52.09
+Rating: 5.40
+Customer Fee: 86.86
+
+Rental 4:
+1981-06-26 to 1984-04-02
+Vehicle: Hyundai Altima - SSD7UGYJXLHAOSF1W
+Miles Traveled: 39.27
+Rating: 6.80
+Customer Fee: 13.75
+
+Rental 5:
+1982-03-09 to 1984-01-14
+Vehicle: Dodge Ariya - S6VEKEBV3CZ55WSUZ
+Miles Traveled: 0.02
+Rating: 7.70
+Customer Fee: 50.29
+
+Rental 6:
+1982-04-21 to 1984-08-29
+Vehicle: Jeep Charger - 68E7MYMU6VOM305PR
+Miles Traveled: 28.15
+Rating: 0.20
+Customer Fee: 73.70
+
+Rental 7:
+1981-01-17 to 1981-01-20
+Vehicle: Toyota Cadenza - 840CSVXAVLQ8FXJ1G
+Miles Traveled: 62.12
+Rating: 9.60
+Customer Fee: 26.78
+
+Rental 8:
+1981-10-19 to 1983-06-15
+Vehicle: Mercedes-Benz Charger - 045MIT1WM1582PHRP
+Miles Traveled: 16.54
+Rating: 5.10
+Customer Fee: 96.37
+
+Rental 9:
+1981-03-17 to 1982-04-06
+Vehicle: Hyundai Altima - SSD7UGYJXLHAOSF1W
+Miles Traveled: 96.22
+Rating: 5.90
+Customer Fee: 56.56
+
+Rental 10:
+1980-02-01 to 1984-07-25
+Vehicle: Mercedes-Benz Charger - 045MIT1WM1582PHRP
+Miles Traveled: 97.94
+Rating: 6.20
+Customer Fee: 41.72
+
+Overall Summary:
+Total Rentals: 10
+Total Miles Traveled: 490.22
+Total Customer Fees: 510.49
+Most Commonly Rented Vehicle: Porsche Atlas Cross Sport

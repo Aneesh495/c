@@ -1,0 +1,160 @@
+Rental History for Crystal Franey-Leffler:
+Rental 1:
+1984-02-24 to 1984-02-30
+Vehicle: Honda A6 allroad - L591UWUETYI7JV6BV
+Miles Traveled: 1.44
+Rating: 3.50
+Customer Fee: 86.14
+
+Rental 2:
+1982-11-02 to 1983-07-19
+Vehicle: Ford Blazer - EX3FUFO2AYVTD5ZFD
+Miles Traveled: 12.66
+Rating: 9.00
+Customer Fee: 58.47
+
+Rental 3:
+1982-12-14 to 1983-12-27
+Vehicle: Lincoln Blazer - 0UFRH0DLY7U3ULJR5
+Miles Traveled: 19.95
+Rating: 3.60
+Customer Fee: 87.19
+
+Rental 4:
+1980-04-17 to 1983-11-08
+Vehicle: Lincoln Challenger - DWCQ5KSZJXFDMKMHM
+Miles Traveled: 22.88
+Rating: 5.40
+Customer Fee: 37.71
+
+Rental 5:
+1981-01-09 to 1982-03-10
+Vehicle: Lincoln Ascent - BWJDD6M8H82FBMX5V
+Miles Traveled: 70.34
+Rating: 0.10
+Customer Fee: 12.41
+
+Rental 6:
+1980-04-03 to 1980-07-29
+Vehicle: Porsche C-HR - 4AMQVVYEYLFDIRQC9
+Miles Traveled: 36.00
+Rating: 6.40
+Customer Fee: 73.01
+
+Rental 7:
+1982-01-07 to 1984-03-09
+Vehicle: Bentley Atlas Cross Sport - 5Z476BJWUYO2OY4S7
+Miles Traveled: 28.36
+Rating: 0.20
+Customer Fee: 75.13
+
+Rental 8:
+1980-11-21 to 1981-11-10
+Vehicle: Lamborghini BRZ - 6Z91EIS3EQ0MOIHYT
+Miles Traveled: 96.63
+Rating: 6.10
+Customer Fee: 57.06
+
+Rental 9:
+1980-05-30 to 1981-10-25
+Vehicle: Hyundai Bronco - GT177RBS5QKFLV6HT
+Miles Traveled: 85.91
+Rating: 5.40
+Customer Fee: 41.77
+
+Rental 10:
+1983-01-19 to 1984-09-26
+Vehicle: Porsche C-HR - 4AMQVVYEYLFDIRQC9
+Miles Traveled: 89.75
+Rating: 6.60
+Customer Fee: 9.62
+
+Rental 11:
+1980-07-07 to 1984-02-21
+Vehicle: Ford Blazer - EX3FUFO2AYVTD5ZFD
+Miles Traveled: 71.75
+Rating: 1.10
+Customer Fee: 70.74
+
+Rental 12:
+1982-01-03 to 1982-01-28
+Vehicle: Porsche C-HR - 4AMQVVYEYLFDIRQC9
+Miles Traveled: 40.60
+Rating: 8.10
+Customer Fee: 92.87
+
+Rental 13:
+1981-10-07 to 1982-02-27
+Vehicle: Lamborghini BRZ - 6Z91EIS3EQ0MOIHYT
+Miles Traveled: 8.63
+Rating: 7.50
+Customer Fee: 5.45
+
+Rental 14:
+1982-05-22 to 1983-08-12
+Vehicle: Honda Bolt EV - KHLA7Q5EER5UB8OIH
+Miles Traveled: 79.69
+Rating: 3.70
+Customer Fee: 27.49
+
+Rental 15:
+1982-02-20 to 1984-10-11
+Vehicle: Jeep CLA - R79BSFCPU36CXW97B
+Miles Traveled: 6.56
+Rating: 8.30
+Customer Fee: 40.23
+
+Rental 16:
+1980-05-17 to 1981-02-19
+Vehicle: Ford Blazer - EX3FUFO2AYVTD5ZFD
+Miles Traveled: 62.61
+Rating: 4.10
+Customer Fee: 84.13
+
+Rental 17:
+1981-11-07 to 1981-12-26
+Vehicle: Honda Bolt EV - KHLA7Q5EER5UB8OIH
+Miles Traveled: 15.52
+Rating: 2.50
+Customer Fee: 81.04
+
+Rental 18:
+1981-12-02 to 1984-01-05
+Vehicle: Bentley Atlas Cross Sport - 5Z476BJWUYO2OY4S7
+Miles Traveled: 32.37
+Rating: 7.00
+Customer Fee: 10.62
+
+Rental 19:
+1981-11-21 to 1983-09-01
+Vehicle: Bentley Atlas Cross Sport - 5Z476BJWUYO2OY4S7
+Miles Traveled: 41.51
+Rating: 0.90
+Customer Fee: 14.83
+
+Rental 20:
+1983-05-23 to 1984-09-24
+Vehicle: Bentley Atlas Cross Sport - 5Z476BJWUYO2OY4S7
+Miles Traveled: 15.47
+Rating: 6.00
+Customer Fee: 30.51
+
+Rental 21:
+1981-01-18 to 1983-12-14
+Vehicle: Hyundai Bronco - GT177RBS5QKFLV6HT
+Miles Traveled: 48.53
+Rating: 6.90
+Customer Fee: 57.57
+
+Rental 22:
+1980-01-17 to 1982-07-11
+Vehicle: Lincoln Blazer - 0UFRH0DLY7U3ULJR5
+Miles Traveled: 33.94
+Rating: 8.20
+Customer Fee: 41.21
+
+Overall Summary:
+Total Rentals: 22
+Total Miles Traveled: 921.10
+Total Customer Fees: 1095.20
+Most Commonly Rented Vehicle: Bentley Atlas Cross Sport

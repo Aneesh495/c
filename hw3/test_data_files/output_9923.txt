@@ -1,0 +1,49 @@
+Rental History for Sam Lebsack:
+
+Rental 1:
+1980-11-16 to 1980-11-28
+Vehicle: Jeep Bentayga - UH1GUZF93KFFEPJ8D
+Miles Traveled: 38.62
+Rating: 3.50
+Customer Fee: 26.04
+
+Rental 2:
+1981-02-04 to 1982-10-03
+Vehicle: GMC Camry - KXJPPTZS0K7J7H9HU
+Miles Traveled: 15.31
+Rating: 1.40
+Customer Fee: 34.74
+
+Rental 3:
+1981-07-09 to 1982-07-21
+Vehicle: Audi A6 allroad - KQKKKWELTZW8L1B8S
+Miles Traveled: 36.39
+Rating: 2.10
+Customer Fee: 36.98
+
+Rental 4:
+1981-02-20 to 1982-06-21
+Vehicle: Jeep Bentayga - UH1GUZF93KFFEPJ8D
+Miles Traveled: 90.15
+Rating: 8.00
+Customer Fee: 15.72
+
+Rental 5:
+1980-02-22 to 1980-09-24
+Vehicle: Dodge Civic Type R - EX7M56VPJG1QMLL4R
+Miles Traveled: 58.36
+Rating: 5.70
+Customer Fee: 27.33
+
+Rental 6:
+1980-11-13 to 1981-11-28
+Vehicle: Toyota Atlas Cross Sport - JBIZA64WRPE5S5HZP
+Miles Traveled: 94.81
+Rating: 1.50
+Customer Fee: 49.14
+
+Overall Summary:
+Total Rentals: 6
+Total Miles Traveled: 333.64
+Total Customer Fees: 189.95
+Most Commonly Rented Vehicle: Jeep Bentayga

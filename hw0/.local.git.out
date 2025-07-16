@@ -1,0 +1,18 @@
+Your branch is up to date with 'origin/master'.
+[master 9fe98b7] Submission for homework hw0
+ Committer: Aneesh Krishna Parthasarathy <parthas6@data.cs.purdue.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 3 files changed, 35 insertions(+)
+ create mode 100644 answers
+ create mode 100644 hello.c
+ create mode 100644 hello.h

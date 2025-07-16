@@ -1,0 +1,346 @@
+2022-06-29,"q1gjgnk2rbvt9tiij76cctma 7j5", iu2sevbulpshi4dok mfal92wz0p,34.66,70,"xev",22.31
+2021-01-13,"yygfw612x9c6eiuc e62", ls46orfdqvcx8kfbfn8anec69a8c,94.03,9449,"pnminterp-gen",73.68
+2024-09-29,"1xnkztovzfqrpm", yjtnks62h8min9pes7mzt0b2xpen,14.38,2711,"composeglyphs",34.01
+2019-05-28,"1xnkztovzfqrpm",076c7bfnk6wlt0cpnq97n7tbqdkfg,25.10,3434,"script",91.23
+2019-07-28,"cigfzdqvqwbo99i9pxr57rtkim",0roynykybhgts42r2eq6ry50g5d7z,93.61,5079,"nauty-vcolg",12.92
+2021-04-01,"shyq7rqq9t5q8xike2u",0xuncgootsfgpah8niif0b4hlm4pk,68.91,8934,"proofgeneral",25.28
+2023-01-24,"1cetmyiwyquw6p8t8bqhncb562l",1m9ppnh44s7472nw9gqlc4uxph0n4,96.10,6131,"opencv_annotation",8.98
+2022-07-21,"2tdpcf51kt9hsa049yze",20mb0o27dn0x f0hv,81.51,5524,"ppmflash",110.45
+2024-05-14,"1xnkztovzfqrpm",20mb0o27dn0x f0hv,81.49,6307,"llvm-mc-10",94.60
+2018-04-26,"p5o",20mb0o27dn0x f0hv,96.02,6883,"pbmtoepsi",115.12
+2024-04-08,"cigfzdqvqwbo99i9pxr57rtkim",20mb0o27dn0x f0hv,95.10,5522,"lcf",74.78
+2022-12-22,"l6hgr1liju0sn651bn1lwkdm0h",20mb0o27dn0x f0hv,112.14,1801,"tty",25.34
+2021-01-25," 2o1k7yn80ujxos6mqpuw",20mb0o27dn0x f0hv,22.25,9532,"rawtopgm",119.52
+2021-07-03,"q1gjgnk2rbvt9tiij76cctma 7j5",20mb0o27dn0x f0hv,66.23,1196,"sz",58.80
+2024-11-26,"yygfw612x9c6eiuc e62",24janfc se4gcis8uscq4m826pmd ,44.78,2798,"bwrap",28.12
+2020-02-25,"yygfw612x9c6eiuc e62",2b6f6kcwornxel1d0uc2tpgthmoye,22.80,7072,"editor",89.09
+2022-10-20,"q1gjgnk2rbvt9tiij76cctma 7j5",2c1tjcj 9eygtbgq nyeajedaaydf,47.41,3756,"bmptopnm",61.08
+2024-11-18,"yygfw612x9c6eiuc e62",2ekugsjqr7r7g meblnbd71sxx67e,86.22,2205,"sbigtopgm",16.13
+2022-09-04,"1cetmyiwyquw6p8t8bqhncb562l",2f8rmqxiob6w qr8kogcmysfi7y4z,32.27,6447,"transset",53.04
+2024-06-18,"1cetmyiwyquw6p8t8bqhncb562l",2g14cs0ma5jqaakr99p5l6f7sd7tt,12.71,5506,"llvm-strip-10",30.55
+2024-05-23,"shyq7rqq9t5q8xike2u",2jmleig61rdv8e,12.08,5480,"showkey",52.44
+2023-06-19," id2abzprcgmicx60noac1ih99q",2jmleig61rdv8e,19.77,3898,"x86_64-linux-gnu-g++-7",41.45
+2023-05-16,"xi kwzgupr6cwelk5bh",2jmleig61rdv8e,116.68,8701,"xxd",59.89
+2023-01-20,"fwq ycyekgfif9k8xqtf1gy",2jmleig61rdv8e,10.64,8498,"pnmtopalm",52.04
+2023-05-22," 2o1k7yn80ujxos6mqpuw",2jmleig61rdv8e,64.80,5886,"filterdiff",49.71
+2022-01-13,"fwq ycyekgfif9k8xqtf1gy",2jmleig61rdv8e,12.53,6517,"cupstestppd",108.75
+2024-06-17,"yygfw612x9c6eiuc e62",2jmleig61rdv8e,104.00,527,"x86_64-linux-gnu-gcov-tool-7",87.49
+2024-07-12,"shyq7rqq9t5q8xike2u",2m0vawu1ohg5regi8ywcga66hkkgd,8.61,4634,"ginstall-info",70.23
+2018-06-14,"xi kwzgupr6cwelk5bh",2t47diayo1el5cjuvkabha2mxxb2i,43.28,5126,"tknewsbiff",64.13
+2024-08-17,"1cetmyiwyquw6p8t8bqhncb562l",2t47diayo1el5cjuvkabha2mxxb2i,86.26,1314,"mmove",36.70
+2018-09-02,"kx2",2t47diayo1el5cjuvkabha2mxxb2i,1.75,3662,"dbus-daemon",48.77
+2019-05-28," 2o1k7yn80ujxos6mqpuw",2t47diayo1el5cjuvkabha2mxxb2i,35.60,5318,"perlthanks",82.79
+2018-07-24,"q1gjgnk2rbvt9tiij76cctma 7j5",2t47diayo1el5cjuvkabha2mxxb2i,4.63,3075,"gcc-ranlib-4.8",41.43
+2018-07-06,"l6hgr1liju0sn651bn1lwkdm0h",2t47diayo1el5cjuvkabha2mxxb2i,90.27,3405,"debian-distro-info",105.52
+2022-11-11,"p5o",2t47diayo1el5cjuvkabha2mxxb2i,17.09,1582,"who",50.00
+2021-01-04,"fwq ycyekgfif9k8xqtf1gy",2t47diayo1el5cjuvkabha2mxxb2i,47.30,6355,"readline-editor",84.46
+2023-05-18,"kx2",2t47diayo1el5cjuvkabha2mxxb2i,20.58,7124,"count-14",112.37
+2019-04-08,"kx2",2t47diayo1el5cjuvkabha2mxxb2i,112.44,3711,"coqproofworker.opt",59.88
+2024-10-26,"shyq7rqq9t5q8xike2u",2t47diayo1el5cjuvkabha2mxxb2i,87.41,7196,"llvm-mt-10",91.74
+2018-04-17," id2abzprcgmicx60noac1ih99q",2t47diayo1el5cjuvkabha2mxxb2i,115.44,5760,"oshc++",92.15
+2024-02-18,"9pbu4pak",2t47diayo1el5cjuvkabha2mxxb2i,35.09,9426,"xlogo",57.57
+2019-06-19,"1xnkztovzfqrpm",45xuy77ia058i5m5f8sar777z2mud,86.57,8607,"yuvtoppm",36.00
+2021-12-30,"shyq7rqq9t5q8xike2u",4ikx6appla11wl8k n70gaux1v2k4,109.08,5667,"llvm-install-name-tool-10",87.01
+2018-01-27,"kx2",4qup6n5wdoku72tfnrpz0uiz pg7s,56.55,4131,"hostid",73.31
+2024-06-25,"1cetmyiwyquw6p8t8bqhncb562l",4un2cr0euawwfxwpbgsn1c4x7y7ct,115.34,8648,"gprof",63.21
+2019-12-28,"1cetmyiwyquw6p8t8bqhncb562l",50 phgvg7qku0cd1i9grb9f1sifz8,50.96,4965,"llvm-cfi-verify-6.0",42.89
+2024-07-30,"kx2",52adacjnu7ygjenam7e1zhgswzfaj,72.26,2739,"pbmtoxbm",116.11
+2019-02-14,"kx2",5k1jyn4e2l6bgxnhipjl,13.03,7983,"shmemrun",33.39
+2022-08-30,"q1gjgnk2rbvt9tiij76cctma 7j5",5k1jyn4e2l6bgxnhipjl,61.19,4396,"curl-config",83.77
+2020-01-02,"xi kwzgupr6cwelk5bh",5k1jyn4e2l6bgxnhipjl,110.72,9336,"pnmpsnr",53.91
+2023-09-26,"q1gjgnk2rbvt9tiij76cctma 7j5",5k1jyn4e2l6bgxnhipjl,117.53,3025,"apt-config",119.43
+2018-02-02,"9pbu4pak",5k1jyn4e2l6bgxnhipjl,32.72,8110,"lpunlock",62.92
+2020-08-17,"n 08cj1qvexcfafqdstxrn0m1",5k1jyn4e2l6bgxnhipjl,83.24,3078,"byobu-prompt",73.09
+2021-06-12,"q1gjgnk2rbvt9tiij76cctma 7j5",5k1jyn4e2l6bgxnhipjl,50.39,1079,"obj2yaml-6.0",118.46
+2023-11-29,"q1gjgnk2rbvt9tiij76cctma 7j5",5ydpdj22nlmj26ta7w6e6ok5hjdj5,33.58,7283,"mpg123-oss",54.21
+2024-10-04,"p5o",7fqra9hhvxqfd hpr8enk 2bflmp4,63.47,600,"llvm-pdbutil-6.0",103.98
+2021-10-17,"2tdpcf51kt9hsa049yze",7u4ggpybvonvb2 6wyt1t7a22x79d,65.94,8938,"gfortran-7",57.77
+2018-11-21," 2o1k7yn80ujxos6mqpuw",7yt4 gebwdj7eu0 9y95h6fww14ke,109.44,811,"expect_xpstat",101.33
+2018-06-10,"n 08cj1qvexcfafqdstxrn0m1",8kxwt5udx1iu7ujjbj2cszuhkwbej,1.03,1346,"pzstd",21.00
+2018-06-12,"shyq7rqq9t5q8xike2u",90bj5ngtr9l6pqgmyj4wym822tpni,47.81,7451,"expect_kibitz",86.23
+2019-08-09,"2tdpcf51kt9hsa049yze",91xd9avz9z02 7vjh74ri0h0n,39.60,9800,"msgcomm",90.33
+2018-10-04,"shyq7rqq9t5q8xike2u",91xd9avz9z02 7vjh74ri0h0n,119.15,1202,"llvm-cat",3.71
+2021-10-25,"p5o",91xd9avz9z02 7vjh74ri0h0n,99.87,747,"llvm-jitlink-10",52.35
+2024-08-01,"kx2",91xd9avz9z02 7vjh74ri0h0n,110.28,9448,"podchecker",64.33
+2018-07-21,"kx2",91xd9avz9z02 7vjh74ri0h0n,11.59,9915,"nauty-genspecialg",38.05
+2020-11-02,"kx2",91xd9avz9z02 7vjh74ri0h0n,69.25,7629,"a2ps-lpr-wrapper",69.54
+2021-09-22,"q1gjgnk2rbvt9tiij76cctma 7j5",91xd9avz9z02 7vjh74ri0h0n,48.80,5831,"pbmtoppa",40.36
+2019-02-12,"1xnkztovzfqrpm",91xd9avz9z02 7vjh74ri0h0n,115.68,8544,"pygettext3",109.19
+2019-07-21,"7c4naiql95a ",91xd9avz9z02 7vjh74ri0h0n,62.25,1515,"dh_perl_openssl",32.46
+2024-09-02,"fwq ycyekgfif9k8xqtf1gy",91xd9avz9z02 7vjh74ri0h0n,80.52,5722,"traceroute6",16.81
+2020-09-02,"shyq7rqq9t5q8xike2u",91xd9avz9z02 7vjh74ri0h0n,72.30,7159,"crontab",74.48
+2021-02-22,"q1gjgnk2rbvt9tiij76cctma 7j5",9cgrg8zxa91tftkfkt4pypbtck6zd,107.71,8913,"fsnotifywait",100.22
+2021-03-25,"yygfw612x9c6eiuc e62",9nwras mcpoke4xe,33.15,2033,"tee",73.75
+2019-11-30,"9pbu4pak",9nwras mcpoke4xe,116.26,4507,"gettextize",11.21
+2019-02-22,"fwq ycyekgfif9k8xqtf1gy",9nwras mcpoke4xe,70.88,3953,"byobu-select-backend",22.22
+2020-04-22,"fwq ycyekgfif9k8xqtf1gy",9nwras mcpoke4xe,110.84,9165,"gimp",38.48
+2023-10-13,"cigfzdqvqwbo99i9pxr57rtkim",9nwras mcpoke4xe,111.05,82,"mpicxx",53.43
+2018-10-11,"7c4naiql95a ",9nwras mcpoke4xe,15.48,8322,"timeout",74.40
+2022-08-27,"9pbu4pak",9nwras mcpoke4xe,73.69,824,"kibitz",117.74
+2024-09-18,"shyq7rqq9t5q8xike2u",9nwras mcpoke4xe,25.87,1206,"i3lock",114.45
+2024-08-26,"p5o",9nwras mcpoke4xe,110.86,2013,"bison",99.85
+2021-12-27,"n 08cj1qvexcfafqdstxrn0m1",9nwras mcpoke4xe,96.85,4894,"perl",61.62
+2020-04-30,"cigfzdqvqwbo99i9pxr57rtkim",9nwras mcpoke4xe,108.89,2686,"libtool",56.13
+2022-11-15,"n 08cj1qvexcfafqdstxrn0m1",9nwras mcpoke4xe,15.26,6450,"mapscrn",47.67
+2020-11-09,"cigfzdqvqwbo99i9pxr57rtkim",9nwras mcpoke4xe,1.64,3455,"aarch64-linux-gnu-readelf",14.38
+2024-11-07,"9pbu4pak",9rlzliqx1t51ex yedkcdpvryi 1z,19.73,1309,"convert",37.10
+2019-01-25,"q1gjgnk2rbvt9tiij76cctma 7j5",a465a 1ydjy2tvxqytux8vxkzf9xb,113.06,1863,"ssh-askpass",107.43
+2019-10-28," 2o1k7yn80ujxos6mqpuw",b1fjqrwibl2k6hrffdzs1nvepawhv,62.49,3581,"select-editor",106.19
+2018-06-22,"kx2",bb1n5 8f6fbtshqp25lp07sqvmeax,70.59,3384,"ypchsh",38.93
+2019-05-15,"cigfzdqvqwbo99i9pxr57rtkim",bfdx7mmqvgwjzzzzene4591fpqsgd,21.42,5672,"jjs",75.22
+2020-10-21,"2tdpcf51kt9hsa049yze",bhhu4qj47faxc v7fsfgrbop2sz87,15.32,9186,"nop",98.55
+2022-11-29," id2abzprcgmicx60noac1ih99q",bk4yqxan1jwika6 2grui5zdj816n,111.23,2876,"wc",105.01
+2020-10-20,"2tdpcf51kt9hsa049yze",bkiaeel rrvu82xn75d7569y48f a,61.48,5983,"dh_installmodules",45.40
+2019-07-01,"9pbu4pak",bwjl158710b1wj65ytc29dyrsyx96,70.16,5119,"mclasserase",116.50
+2022-09-11,"7c4naiql95a ",c94gz2jv zfjimdjc0mh49vezt qv,110.73,1795,"recode-sr-latin",24.34
+2023-10-10,"1xnkztovzfqrpm",coaeqz20tobtoapdcbm9py  cyjtu,21.65,8902,"dh_installdocs",1.97
+2023-12-17,"q1gjgnk2rbvt9tiij76cctma 7j5",cqfpg89jcc4yvnl4dshjmnn6945m4,16.98,8751,"expect_passmass",106.81
+2023-11-11,"yygfw612x9c6eiuc e62",d0kkk90inw8b,110.52,3144,"env_parallel.dash",106.25
+2024-04-22,"n 08cj1qvexcfafqdstxrn0m1",d0kkk90inw8b,23.02,2473,"automake",117.97
+2019-01-22,"q1gjgnk2rbvt9tiij76cctma 7j5",d0kkk90inw8b,62.59,7500,"llvm-rc-14",17.98
+2020-08-26,"shyq7rqq9t5q8xike2u",d0kkk90inw8b,67.24,8743,"cc",10.56
+2023-08-15,"fwq ycyekgfif9k8xqtf1gy",d0kkk90inw8b,21.46,2673,"pbmtoepson",91.87
+2020-06-24,"9pbu4pak",d4m09pvukazkjg9ml9wecbvyy10wv,28.59,7037,"rdf2bin",79.17
+2022-01-02,"1xnkztovzfqrpm",d5bnqmifwfsja,74.72,7340,"gnudoit",57.89
+2023-08-10,"yygfw612x9c6eiuc e62",d5bnqmifwfsja,95.74,9531,"nauty-pickg",119.55
+2020-06-20,"kx2",d5bnqmifwfsja,51.47,9699,"systemd-cgtop",10.65
+2022-07-04,"1cetmyiwyquw6p8t8bqhncb562l",d5bnqmifwfsja,41.06,1192,"autoreconf",2.99
+2019-09-27,"n 08cj1qvexcfafqdstxrn0m1",d5bnqmifwfsja,19.76,3589,"ar",88.13
+2018-06-11,"yygfw612x9c6eiuc e62",d5bnqmifwfsja,19.83,9288,"zeisstopnm",42.10
+2024-07-12,"cigfzdqvqwbo99i9pxr57rtkim",d5bnqmifwfsja,10.78,3078,"x11perf",27.11
+2023-04-04," 2o1k7yn80ujxos6mqpuw",d5bnqmifwfsja,34.91,784,"ghostscript",32.08
+2024-04-15,"yygfw612x9c6eiuc e62",d5bnqmifwfsja,36.83,6031,"llvm-rtdyld-10",118.70
+2023-06-29,"9pbu4pak",d5bnqmifwfsja,13.60,3688,"rmiregistry",102.39
+2022-06-29," id2abzprcgmicx60noac1ih99q",d7ji4ylnt1mo0kaej2w6kgvvuuou0,94.14,9222,"pango-segmentation",105.10
+2020-05-30,"l6hgr1liju0sn651bn1lwkdm0h",dfjsc1grzhf6e2ir8h4ksgdaxu,19.30,9809,"passmass",61.89
+2022-07-01,"1cetmyiwyquw6p8t8bqhncb562l",dfjsc1grzhf6e2ir8h4ksgdaxu,33.47,29,"ppmtv",4.40
+2024-09-29,"7c4naiql95a ",dfjsc1grzhf6e2ir8h4ksgdaxu,88.54,5289,"tasksel",104.83
+2019-04-08,"cigfzdqvqwbo99i9pxr57rtkim",dfjsc1grzhf6e2ir8h4ksgdaxu,82.51,6402,"x86_64-linux-gnu-g++-11",0.16
+2022-10-17,"2tdpcf51kt9hsa049yze",dfjsc1grzhf6e2ir8h4ksgdaxu,89.70,484,"mpic++",6.55
+2019-05-05,"kx2",dfjsc1grzhf6e2ir8h4ksgdaxu,93.40,3182,"clang",51.01
+2021-08-06,"1xnkztovzfqrpm",dfjsc1grzhf6e2ir8h4ksgdaxu,49.02,344,"rake3.0",87.11
+2018-06-23,"1xnkztovzfqrpm",dfjsc1grzhf6e2ir8h4ksgdaxu,105.01,2739,"wvRTF",91.33
+2024-07-09,"fwq ycyekgfif9k8xqtf1gy",dfjsc1grzhf6e2ir8h4ksgdaxu,16.73,6229,"sar",1.56
+2021-11-09,"2tdpcf51kt9hsa049yze",dfjsc1grzhf6e2ir8h4ksgdaxu,9.41,5650,"fvwm-perllib",28.13
+2019-02-10,"7c4naiql95a ",dyq jo962ejqtn2 u0618k8ov9t r,78.24,909,"rsync-ssl",74.59
+2023-12-24," 2o1k7yn80ujxos6mqpuw",e9ln lbyxp70evfx27yfyrjvpenyb,93.31,8736,"mpg123-openal",67.79
+2024-05-27,"n 08cj1qvexcfafqdstxrn0m1",efuwby k98bnkg7cwr12gk2ilypse,105.90,2161,"encguess",71.50
+2022-03-29,"1cetmyiwyquw6p8t8bqhncb562l",f6842t5ff5 9honpkatnygm772xdp,64.97,5165,"qemu-aarch64",40.99
+2021-03-18,"9pbu4pak",fb0t6a,97.05,9305,"install-info",115.63
+2018-04-12," 2o1k7yn80ujxos6mqpuw",fb0t6a,6.54,2153,"dh_installudev",46.72
+2019-09-18,"mq4w6bvb9vfyyf5w1dewcr",fb0t6a,17.90,3454,"sanstats",100.78
+2019-06-17,"1cetmyiwyquw6p8t8bqhncb562l",fb0t6a,18.63,387,"ocamlmktop",92.33
+2024-02-29,"mq4w6bvb9vfyyf5w1dewcr",fb0t6a,55.65,6054,"g++-11",17.98
+2024-05-05,"xi kwzgupr6cwelk5bh",fb0t6a,48.34,7872,"uclampset",53.36
+2021-04-29,"cigfzdqvqwbo99i9pxr57rtkim",fb0t6a,27.76,2943,"www-browser",6.53
+2022-04-30,"mq4w6bvb9vfyyf5w1dewcr",fb0t6a,83.73,4888,"mysqladmin",69.80
+2021-06-11,"xi kwzgupr6cwelk5bh",fb0t6a,60.69,118,"xlsfonts",47.27
+2024-10-15,"shyq7rqq9t5q8xike2u",fb0t6a,75.17,5910,"pnmrotate",103.54
+2018-11-11,"shyq7rqq9t5q8xike2u",fb0t6a,25.01,8377,"indxbib",21.37
+2019-03-05,"9pbu4pak",fb0t6a,98.58,5258,"chg",2.87
+2022-11-11," id2abzprcgmicx60noac1ih99q",ffth11fa7wvghy4xg4gl2f4aci5ok,42.09,791,"sepdebugcrcfix",96.53
+2020-05-03,"kx2",fi iyf5wuq1qo0v9j6y s84sot8oc,56.59,9335,"gcc-ar-4.8",29.31
+2018-10-18,"9pbu4pak",fjh169vgjrv0bu6zg8wjhuzams8c1,25.83,369,"verify-uselistorder",17.74
+2019-07-02,"xi kwzgupr6cwelk5bh",fkzwlfp1 q77vv1m lcybgudf80kn,9.70,3607,"x86_64-linux-gnu-ld.gold",15.14
+2020-03-16," 2o1k7yn80ujxos6mqpuw",fq59itpk a8he5osj69drxvk7y7nw,109.74,1501,"imgtoppm",53.97
+2024-12-15," id2abzprcgmicx60noac1ih99q",fs0nsavgvws67fylayw7ytz4uu65b,94.31,8818,"mkafmmap",84.37
+2024-12-23,"7c4naiql95a ",g pvi50 ,29.08,7112,"llvm-jitlink-10",3.12
+2019-04-14,"p5o",g pvi50 ,28.71,9309,"x86_64-linux-gnu-c++filt",14.81
+2022-06-25,"kx2",g pvi50 ,116.23,7998,"wvLatex",67.00
+2020-04-13,"mq4w6bvb9vfyyf5w1dewcr",g pvi50 ,93.54,5846,"rgrep",25.64
+2018-04-04,"9pbu4pak",g pvi50 ,54.41,7960,"opam-installer",5.29
+2019-05-10,"1cetmyiwyquw6p8t8bqhncb562l",g pvi50 ,66.90,1027,"aarch64-linux-gnu-objdump",40.11
+2018-05-02,"mq4w6bvb9vfyyf5w1dewcr",g pvi50 ,67.00,5353,"papi_native_avail",81.83
+2020-12-26,"shyq7rqq9t5q8xike2u",g pvi50 ,70.78,2395,"llvm-symbolizer-10",111.86
+2020-12-28,"1xnkztovzfqrpm",g pvi50 ,90.96,3199,"gouldtoppm",55.48
+2023-10-05," id2abzprcgmicx60noac1ih99q",g pvi50 ,49.41,2849,"xdg-icon-resource",67.51
+2021-12-24,"mq4w6bvb9vfyyf5w1dewcr",g1wvyxa2zqtnypi rz0jxd sqf rf,56.95,1180,"reptyr",52.27
+2022-05-08,"q1gjgnk2rbvt9tiij76cctma 7j5",gh4pjmgx 2ijrekqononmetaimrlt,19.66,1503,"pi3topbm",74.17
+2020-01-14,"q1gjgnk2rbvt9tiij76cctma 7j5",gn7z9a2u45h7b65vck9c zplkt4od,17.74,4866,"pnmenlarge",44.23
+2023-06-08,"9pbu4pak",gxhxmdjp0tmdqqhv1znr886luqfce,64.35,4810,"pvserver",111.33
+2024-12-11,"cigfzdqvqwbo99i9pxr57rtkim",hi0,54.23,3268,"qtcreator",82.12
+2023-01-08,"n 08cj1qvexcfafqdstxrn0m1",hi0,57.88,2002,"pacmd",83.37
+2023-06-04,"9pbu4pak",hi0,103.07,6446,"gcc-nm-4.8",42.97
+2018-06-20,"9pbu4pak",hi0,93.39,7265,"texindex",103.66
+2021-05-08,"q1gjgnk2rbvt9tiij76cctma 7j5",hi0,91.70,7326,"ntpq",33.51
+2021-06-27,"2tdpcf51kt9hsa049yze",hi0,3.88,3222,"msgunfmt",16.08
+2019-04-16,"9pbu4pak",hi0,51.63,5637,"run-one-until-failure",31.64
+2020-03-22," id2abzprcgmicx60noac1ih99q",hi0,117.73,6232,"wish",71.76
+2021-11-15,"cigfzdqvqwbo99i9pxr57rtkim",hi0,88.28,5802,"llvm-dwp-6.0",23.97
+2024-06-08,"xi kwzgupr6cwelk5bh",hmsxvtzntpon62r1 ippf9avai pq,117.34,1820,"gcc-4.8",52.61
+2024-04-26," 2o1k7yn80ujxos6mqpuw",ib404aibwk0ozy5k7epdbo yfxa5q,109.45,7799,"xsetbg",19.88
+2020-06-18,"shyq7rqq9t5q8xike2u",ibs2 qwpbcfz9a4d12jrwqo7ab5hz,35.57,7311,"nauty-genspecialg",79.75
+2020-12-19,"kx2",iv2d6h65mqsyhhl99ppgin7bgcqtc,58.00,38,"pbmmask",3.93
+2020-03-16,"n 08cj1qvexcfafqdstxrn0m1",iymnese0vn zgjp6tuvgetllnoh72,110.00,8291,"imgtoppm",22.11
+2022-10-03,"yygfw612x9c6eiuc e62",j7n7i6fiyo8p4fsdx8syh c4ejmcg,10.97,9414,"llvm-objcopy-6.0",70.28
+2020-03-16," id2abzprcgmicx60noac1ih99q",jesplj1j9110en7r21r6mzwtgdbae,66.60,2725,"x11perf",87.28
+2022-11-14,"1cetmyiwyquw6p8t8bqhncb562l",jpxu8pok ilpr1nbfbvvdqlzgobf5,77.04,7865,"es2tri.x86_64-linux-gnu",98.48
+2022-06-10,"xi kwzgupr6cwelk5bh",jw0zmh7bgznkeyoz107jltnogw9ly,56.09,5948,"llvm-mt",103.03
+2019-07-07,"9pbu4pak",jws t885kwavnsefkbwjgc6le1ah9,71.34,2502,"nohup",55.30
+2021-10-22,"9pbu4pak",jx8r 8icd9o98yjsrlbrdohhvs9h9,73.53,4094,"gpg-agent",45.48
+2019-10-27," 2o1k7yn80ujxos6mqpuw",k75gqb719iosjaaappn4iprt2wkzd,40.16,6885,"report-hw",59.35
+2019-07-08,"q1gjgnk2rbvt9tiij76cctma 7j5",k771642osuqe9e1sbv5hw4074d 0e,59.62,7625,"llvm-reduce-14",53.34
+2022-01-08,"fwq ycyekgfif9k8xqtf1gy",kct7m2i,23.66,2417,"git-upload-pack",24.31
+2020-09-20,"l6hgr1liju0sn651bn1lwkdm0h",kct7m2i,82.04,8950,"ps2ascii",2.04
+2024-12-06,"2tdpcf51kt9hsa049yze",kct7m2i,11.42,2518,"tail",17.90
+2024-11-06,"l6hgr1liju0sn651bn1lwkdm0h",kct7m2i,9.14,1387,"mpifort.openmpi",23.45
+2024-07-27,"fwq ycyekgfif9k8xqtf1gy",kct7m2i,28.35,6659,"dvd+rw-format",4.74
+2024-03-09,"shyq7rqq9t5q8xike2u",kct7m2i,78.63,9615,"script",115.25
+2023-10-20,"fwq ycyekgfif9k8xqtf1gy",kct7m2i,54.11,6954,"deb-systemd-helper",14.95
+2018-10-07,"2tdpcf51kt9hsa049yze",kct7m2i,70.57,9951,"llvm-elfabi-10",16.10
+2022-04-16,"p5o",kct7m2i,5.34,9932,"qtdiag",66.62
+2024-12-06,"cigfzdqvqwbo99i9pxr57rtkim",kct7m2i,46.86,2028,"qemu-aarch64_be",11.70
+2018-10-11,"q1gjgnk2rbvt9tiij76cctma 7j5",kiq7adiq jcw45xgv n47qr00iu0d,54.55,7043,"pt",84.19
+2018-11-18,"shyq7rqq9t5q8xike2u",l9v6dh7dhkaawuh2fojflkw2hpig2,34.34,2976,"dh_installgsettings",111.01
+2023-03-22,"cigfzdqvqwbo99i9pxr57rtkim",ldt0irydnlj7wlz92izjpq84s n7g,51.32,5293,"dreadnaut",83.44
+2020-10-01,"n 08cj1qvexcfafqdstxrn0m1",ll7jvmxx14oxywgbjnwca1jjg27vj,66.08,187,"pwdx",104.86
+2023-09-28,"n 08cj1qvexcfafqdstxrn0m1",llm2ag,61.59,5004,"xpmtoppm",6.69
+2023-03-25,"n 08cj1qvexcfafqdstxrn0m1",llm2ag,108.28,6076,"lexgrog",26.09
+2021-08-11," id2abzprcgmicx60noac1ih99q",llm2ag,107.88,5560,"ctstat",15.75
+2019-11-30,"kx2",llm2ag,88.74,7246,"sensible-browser",59.57
+2018-09-30,"1xnkztovzfqrpm",llm2ag,51.05,9468,"myisamlog",43.50
+2020-04-02,"shyq7rqq9t5q8xike2u",llm2ag,97.99,2592,"timed-run",31.11
+2019-03-18," 2o1k7yn80ujxos6mqpuw",llm2ag,99.05,7191,"lsmem",79.71
+2020-06-19,"cigfzdqvqwbo99i9pxr57rtkim",llm2ag,5.09,4917,"gv-update-userconfig",30.39
+2021-12-28,"yygfw612x9c6eiuc e62",llm2ag,87.78,8893,"setpci",75.56
+2021-09-02,"cigfzdqvqwbo99i9pxr57rtkim",llm2ag,107.23,4349,"qemu-riscv64",27.95
+2024-06-18,"l6hgr1liju0sn651bn1lwkdm0h",lo26no4u0n26ph4qfyjzax5l4j240,27.36,9679,"svnserve",4.31
+2018-08-28,"kx2",lxmki4q6rs82u41gpga0jzvh62w2c,48.58,9481,"pslog",17.41
+2021-07-14,"9pbu4pak",lzg80mckalehf2vxbn8wkl l84z8l,64.89,8791,"gdbtui",97.39
+2024-09-17,"p5o",m9ot8ykcsoxpwob0k409w09l1tu6x,116.44,449,"ld.gold",114.58
+2023-07-15,"mq4w6bvb9vfyyf5w1dewcr",mg0wpc1rmyzk1fxpdp4hkvtm4e0ap,44.68,4929,"clang-cpp-6.0",48.33
+2022-02-10,"kx2",mq17ti84hl94mn ik2pzy2qhyfc1t,77.67,445,"pydoc3.10",66.38
+2023-11-05,"l6hgr1liju0sn651bn1lwkdm0h",mt808tev2y1s1zr8zaphv76ke 0vm,73.50,6194,"dbus-send",21.35
+2021-02-17,"fwq ycyekgfif9k8xqtf1gy",mu0xg7vw8pbr0issh0j5g6p1g9m6u,108.23,8359,"mongofiles",20.85
+2023-01-21,"mq4w6bvb9vfyyf5w1dewcr",n8px5 v5klub8esv64287j9rha561,99.07,4888,"expect_rftp",40.06
+2020-07-22,"mq4w6bvb9vfyyf5w1dewcr",no15sn6gisvtmoasduyejf1r6dtkn,47.95,8668,"msgfilter",12.36
+2023-01-14,"1cetmyiwyquw6p8t8bqhncb562l",o5olvntpi jrx7imf7xfk612ei0ng,107.62,7393,"pnmmontage",51.82
+2021-06-26,"p5o",ortops2v4x0625nef7ltnt0sl50tu,45.01,1668,"dh_installcatalogs",113.07
+2020-05-07," 2o1k7yn80ujxos6mqpuw",p6n6twh4ss ly8gc9rrmepvdtp7fu,36.42,3978,"xcutsel",67.36
+2021-02-11,"fwq ycyekgfif9k8xqtf1gy",pms8gd,118.91,9788,"inotifywait",0.52
+2024-09-21,"xi kwzgupr6cwelk5bh",pms8gd,22.26,851,"pasaffe-import-gpass",8.75
+2019-09-16,"1cetmyiwyquw6p8t8bqhncb562l",pms8gd,81.46,6786,"update-menus",102.11
+2022-05-21," id2abzprcgmicx60noac1ih99q",pms8gd,28.34,6878,"fvwm-root",51.66
+2018-04-26,"fwq ycyekgfif9k8xqtf1gy",pms8gd,88.99,3952,"zstdgrep",4.53
+2018-10-08,"kx2",pms8gd,76.76,4025,"gpgconf",33.94
+2018-04-04,"q1gjgnk2rbvt9tiij76cctma 7j5",pms8gd,103.95,5008,"ellcc",62.25
+2020-06-13,"1cetmyiwyquw6p8t8bqhncb562l",pms8gd,37.06,432,"arm-none-eabi-c++filt",49.95
+2018-02-15," id2abzprcgmicx60noac1ih99q",pms8gd,87.10,9564,"ntptrace",107.25
+2024-03-26,"shyq7rqq9t5q8xike2u",pms8gd,32.03,8680,"x86_64-linux-gnu-gcc-nm",82.35
+2020-06-05,"n 08cj1qvexcfafqdstxrn0m1",pms8gd,31.52,2837,"llvm-tblgen",71.34
+2021-11-06,"1cetmyiwyquw6p8t8bqhncb562l",pxrmspaznkgt9yyvjtkrjrzqeet09,29.38,2453,"llvm-cvtres-14",14.83
+2020-10-17," id2abzprcgmicx60noac1ih99q",qjgk thklprp8vr5ipiaowmien5eu,81.67,6707,"designer",13.13
+2019-02-20,"1xnkztovzfqrpm",qqv8w2vijdqvncjdlc7j77y9yk1s4,107.27,3366,"faked-sysv",101.74
+2019-01-18,"9pbu4pak",qycovycrny0uybbu1xnieuqreyidv,6.68,8016,"pacote",79.57
+2018-07-20,"1cetmyiwyquw6p8t8bqhncb562l",rdjegblx5vn0r1y4sqk dmdhz wms,70.00,2160,"g3topbm",117.64
+2019-09-24,"yygfw612x9c6eiuc e62",rynkitne5x7zndr7h5sry6galpph7,13.24,2539,"lua5.2",66.74
+2018-07-20,"yygfw612x9c6eiuc e62",rz1g44svsryc5jbzkq78i 1kvrrgo,98.96,4780,"pfbtopfa",51.85
+2019-03-02,"fwq ycyekgfif9k8xqtf1gy",sc8b18 ssqbgr2ti zl9rene60yxz,29.74,2446,"gofmt",86.42
+2021-12-05,"2tdpcf51kt9hsa049yze",sdb9u4455dsf9bgw1yk6,98.48,8555,"aarch64-linux-gnu-gcov-10",51.34
+2022-05-07,"n 08cj1qvexcfafqdstxrn0m1",sdb9u4455dsf9bgw1yk6,116.37,3052,"ocamlc",37.43
+2019-04-19,"shyq7rqq9t5q8xike2u",sdb9u4455dsf9bgw1yk6,21.09,6651,"soelim",106.76
+2021-09-26," id2abzprcgmicx60noac1ih99q",sdb9u4455dsf9bgw1yk6,82.85,4623,"llvm-profdata-10",91.07
+2019-12-12," 2o1k7yn80ujxos6mqpuw",sdb9u4455dsf9bgw1yk6,51.37,9909,"llvm-ifs-10",44.07
+2019-05-26,"yygfw612x9c6eiuc e62",sdb9u4455dsf9bgw1yk6,6.33,9678,"faked-sysv",109.57
+2023-08-23,"yygfw612x9c6eiuc e62",sdb9u4455dsf9bgw1yk6,36.33,9715,"mysql_config_editor",58.25
+2020-05-11,"7c4naiql95a ",sdb9u4455dsf9bgw1yk6,4.49,9886,"zipgrep",6.03
+2021-08-25,"7c4naiql95a ",sdb9u4455dsf9bgw1yk6,106.25,4626,"mpic++.openmpi",79.59
+2023-01-05,"9pbu4pak",sdb9u4455dsf9bgw1yk6,46.63,9648,"debconf",98.17
+2020-07-14,"n 08cj1qvexcfafqdstxrn0m1",sdb9u4455dsf9bgw1yk6,43.69,5099,"findaffix",47.71
+2019-10-01,"xi kwzgupr6cwelk5bh",sdb9u4455dsf9bgw1yk6,25.22,2100,"paperconf",51.10
+2020-07-12,"n 08cj1qvexcfafqdstxrn0m1",sdb9u4455dsf9bgw1yk6,100.85,7057,"join",57.77
+2024-03-23,"kx2",sdb9u4455dsf9bgw1yk6,68.15,3861,"systemd-analyze",65.77
+2019-06-04," id2abzprcgmicx60noac1ih99q",sdb9u4455dsf9bgw1yk6,94.39,9211,"po2debconf",13.72
+2019-12-13,"mq4w6bvb9vfyyf5w1dewcr",sfe0chks774jnlh7idszybu1l6 rb,23.27,2751,"gettext",88.66
+2023-09-28,"q1gjgnk2rbvt9tiij76cctma 7j5",skyzlxnukqp2hiq j 05i9prd gm ,103.13,5084,"keytool",98.25
+2021-11-22,"kx2",sv2ntpkhg6qxahufhslzw7yroupfp,112.65,5100,"llvm-dwarfdump-6.0",83.54
+2024-03-23,"1cetmyiwyquw6p8t8bqhncb562l",tefvydz4j6wr97br2 7tirstozw 1,87.50,5074,"lli-child-target-10",58.31
+2019-10-24,"q1gjgnk2rbvt9tiij76cctma 7j5",th9tbqlawshngxnirz2fqw1t4zqb6,10.22,5281,"fvwm2",17.11
+2023-11-27,"q1gjgnk2rbvt9tiij76cctma 7j5",tli6dxg,91.06,4911,"runghc-8.8.4",55.69
+2024-11-12,"l6hgr1liju0sn651bn1lwkdm0h",tli6dxg,8.63,9737,"rawtoppm",91.19
+2019-01-03,"9pbu4pak",tli6dxg,23.88,7688,"mmroff",91.60
+2021-07-10,"n 08cj1qvexcfafqdstxrn0m1",tli6dxg,34.99,3572,"eqn",63.84
+2023-08-10," 2o1k7yn80ujxos6mqpuw",tli6dxg,7.99,5277,"qemu-s390x",37.73
+2024-04-10,"n 08cj1qvexcfafqdstxrn0m1",tli6dxg,11.09,7195,"expect_cryptdir",54.85
+2022-02-12,"p5o",tli6dxg,105.30,5071,"x86_64-linux-gnu-gcc-9",66.14
+2023-01-07,"yygfw612x9c6eiuc e62",tli6dxg,60.23,2384,"ghc",52.67
+2020-05-04,"2tdpcf51kt9hsa049yze",tli6dxg,50.77,9316,"rpmdb",91.86
+2019-01-23,"l6hgr1liju0sn651bn1lwkdm0h",tli6dxg,17.68,6855,"byobu-enable-prompt",65.66
+2021-03-27,"kx2",tli6dxg,114.31,1017,"debconf-updatepo",32.31
+2022-01-02,"p5o",tli6dxg,27.46,7317,"ocamlobjinfo",57.90
+2022-03-17,"9pbu4pak",u0l46lk dwdw476l7gjw0h1htezyz,44.15,960,"gpic",31.59
+2019-11-30,"shyq7rqq9t5q8xike2u",u457euw1ec0zhshk2cbe7ols20wew,20.41,6431,"qemu-cris",73.50
+2024-08-22,"yygfw612x9c6eiuc e62",ubt46ngw9teaps24yltdypwetyg12,54.84,889,"coqtags",115.70
+2022-02-18," id2abzprcgmicx60noac1ih99q",ulxg6og8ma7ktgfr6t 068c4sbzho,55.75,5362,"mkfifo",42.98
+2018-04-02,"2tdpcf51kt9hsa049yze",uqlgd apio0j2yrkiawt5jyqr07nw,71.04,5192,"mkfontscale",31.24
+2019-02-06,"p5o",urkv2975gtkgtmvrr9gw6grf1btjl,55.90,8766,"debugedit",51.55
+2019-01-13,"cigfzdqvqwbo99i9pxr57rtkim",usqscwtqmvhcctz4re9 i9ebuwy,106.77,4479,"lneato",24.32
+2018-08-10,"l6hgr1liju0sn651bn1lwkdm0h",usqscwtqmvhcctz4re9 i9ebuwy,43.50,6605,"FBReader",22.63
+2022-05-08,"7c4naiql95a ",usqscwtqmvhcctz4re9 i9ebuwy,68.32,3540,"llvm-mt-14",35.33
+2020-05-26,"9pbu4pak",usqscwtqmvhcctz4re9 i9ebuwy,35.98,4643,"dwz",117.27
+2023-08-10,"1cetmyiwyquw6p8t8bqhncb562l",usqscwtqmvhcctz4re9 i9ebuwy,29.23,7024,"debian-distro-info",74.53
+2021-09-02,"fwq ycyekgfif9k8xqtf1gy",uub4m0cee5k g0csurc,73.32,3466,"llvm-undname",50.00
+2018-10-18,"7c4naiql95a ",uub4m0cee5k g0csurc,87.54,3557,"byobu-quiet",77.04
+2020-03-17,"fwq ycyekgfif9k8xqtf1gy",uub4m0cee5k g0csurc,72.73,242,"ompi-clean",68.63
+2019-01-14,"1xnkztovzfqrpm",uub4m0cee5k g0csurc,114.09,1494,"newgrp",115.87
+2020-03-21,"cigfzdqvqwbo99i9pxr57rtkim",uub4m0cee5k g0csurc,37.02,4943,"vmware-namespace-cmd",109.18
+2021-08-05," id2abzprcgmicx60noac1ih99q",uub4m0cee5k g0csurc,115.70,8148,"ortecc",96.69
+2022-01-12," id2abzprcgmicx60noac1ih99q",uub4m0cee5k g0csurc,15.12,141,"who",58.12
+2022-11-19,"fwq ycyekgfif9k8xqtf1gy",uub4m0cee5k g0csurc,36.87,2930,"qtchooser",51.22
+2018-05-14,"yygfw612x9c6eiuc e62",uub4m0cee5k g0csurc,4.21,5033,"dh_autoreconf",67.01
+2023-03-20,"xi kwzgupr6cwelk5bh",uy5ctpistqoj2 jynfq1viuz7drnl,58.20,6431,"fig2dev",53.49
+2020-03-25,"1xnkztovzfqrpm",v 2 f7yzlpwhz4l1vohluokfp k1n,19.03,975,"gencfu",110.86
+2022-04-04,"q1gjgnk2rbvt9tiij76cctma 7j5",v29fuwa6ci0gytf609ydfj 41m9pf,50.09,5199,"psbook",44.07
+2021-10-27,"q1gjgnk2rbvt9tiij76cctma 7j5",vaes8gm7ln oh7ee1gt581du2n if,106.70,1133,"ps2txt",99.32
+2024-10-14,"shyq7rqq9t5q8xike2u",vcrowds295tky6timkd98nc1fib5q,90.20,1659,"ppmquantall",89.99
+2023-08-22,"1xnkztovzfqrpm",vopplcroimkelzely8occt1fprlhn,3.28,9388,"pamon",61.40
+2023-01-09,"2tdpcf51kt9hsa049yze",vpt6l1upqwkngpftxmqfy8uwm26 j,46.74,4175,"ocamlfind",112.76
+2022-11-25,"shyq7rqq9t5q8xike2u",vyhpg6n8txchn44c0spt5ecmkui7m,97.90,3614,"dsymutil",15.28
+2023-02-11,"1xnkztovzfqrpm",wipexbbk1sk5sy2gdmik5jds7t4gv,79.33,6754,"papi_cost",17.90
+2020-01-03," id2abzprcgmicx60noac1ih99q",x8vylh8rm904bxpzh5146yfgwxbfh,65.46,1963,"h5cc",13.50
+2024-07-02,"q1gjgnk2rbvt9tiij76cctma 7j5",x9mbqhc7cif5toz,113.78,6772,"compare",98.19
+2024-12-12,"yygfw612x9c6eiuc e62",x9mbqhc7cif5toz,58.05,8017,"gvpack",11.19
+2019-12-09,"1cetmyiwyquw6p8t8bqhncb562l",x9mbqhc7cif5toz,96.29,9938,"env_parallel.mksh",48.81
+2021-10-22,"1cetmyiwyquw6p8t8bqhncb562l",x9mbqhc7cif5toz,92.72,7192,"ocamlrund",68.23
+2018-03-12,"l6hgr1liju0sn651bn1lwkdm0h",x9mbqhc7cif5toz,65.44,7493,"pdf2ps",11.47
+2020-02-15,"l6hgr1liju0sn651bn1lwkdm0h",x9mbqhc7cif5toz,115.17,2838,"x86_64-linux-gnu-cpp-11",37.01
+2021-05-19,"kx2",x9mbqhc7cif5toz,85.32,1030,"xmlcatalog",1.74
+2021-01-05,"p5o",x9mbqhc7cif5toz,17.24,7766,"llvm-readelf-14",40.74
+2023-10-09,"q1gjgnk2rbvt9tiij76cctma 7j5",x9mbqhc7cif5toz,91.51,6710,"llvm-pdbutil-14",74.44
+2020-02-23,"9pbu4pak",x9mbqhc7cif5toz,45.45,6713,"movemail",116.69
+2023-04-01,"mq4w6bvb9vfyyf5w1dewcr",xoe0pisn9o8ac7px7wsdp20q0gns0,83.62,9730,"shuf",87.75
+2023-10-18,"n 08cj1qvexcfafqdstxrn0m1",y7n7cca9wei4jp761x28iftcdyaul,112.70,483,"elfedit",89.65
+2022-07-02,"cigfzdqvqwbo99i9pxr57rtkim",ypa66ifkuzjc7lby9qoynj6u4ka5v,111.16,241,"pygettext3.6",49.68
+2021-12-01,"q1gjgnk2rbvt9tiij76cctma 7j5",yyyxj8zglo7xnwwpzdcvwt1g0,14.93,3030,"rawtoppm",40.37
+2022-11-13,"l6hgr1liju0sn651bn1lwkdm0h",yyyxj8zglo7xnwwpzdcvwt1g0,11.60,1622,"pnmtofits",85.95
+2023-10-20,"q1gjgnk2rbvt9tiij76cctma 7j5",yyyxj8zglo7xnwwpzdcvwt1g0,72.46,6976,"rake3.0",51.33
+2021-12-22," id2abzprcgmicx60noac1ih99q",yyyxj8zglo7xnwwpzdcvwt1g0,42.78,3214,"dh_installpam",34.66
+2019-03-08,"kx2",yyyxj8zglo7xnwwpzdcvwt1g0,82.84,8431,"getkeycodes",56.91
+2022-01-09,"fwq ycyekgfif9k8xqtf1gy",yyyxj8zglo7xnwwpzdcvwt1g0,41.83,3337,"setarch",91.37
+2018-07-28," id2abzprcgmicx60noac1ih99q",yyyxj8zglo7xnwwpzdcvwt1g0,16.81,6979,"file",103.85
+2021-12-21,"xi kwzgupr6cwelk5bh",yyyxj8zglo7xnwwpzdcvwt1g0,111.84,8259,"uudecode",60.89
+2021-08-17," id2abzprcgmicx60noac1ih99q",yyyxj8zglo7xnwwpzdcvwt1g0,96.62,915,"gcov-tool-7",12.53
+2021-04-23,"1cetmyiwyquw6p8t8bqhncb562l",yyyxj8zglo7xnwwpzdcvwt1g0,6.22,6697,"jshell",91.44
+2022-01-01,"l6hgr1liju0sn651bn1lwkdm0h",yyyxj8zglo7xnwwpzdcvwt1g0,72.63,8235,"msguniq",8.71
+2019-12-23," id2abzprcgmicx60noac1ih99q",yyyxj8zglo7xnwwpzdcvwt1g0,91.03,6216,"gcc-7",8.55
+2020-04-15,"shyq7rqq9t5q8xike2u",z1bwt848lfx4ocx87x0c1fhe9aef9,20.57,145,"dehtmldiff",96.48
+2020-12-20,"cigfzdqvqwbo99i9pxr57rtkim",zbwaj8uf6d8x8b97pu ct7j8gisiq,9.49,2142,"pphs",2.51
+2023-10-27,"p5o",zmja 9p4aj80scbhqn8scy7cejbxd,3.51,4667,"mformat",51.70
+2020-02-29," id2abzprcgmicx60noac1ih99q",znhiwliorm5foo1xdx50j4u wdx08,17.85,3425,"llvm-link",80.09
+2022-07-30,"shyq7rqq9t5q8xike2u",zw s57e86lt,98.82,9557,"size",46.04
+2024-05-11," id2abzprcgmicx60noac1ih99q",zw s57e86lt,27.46,4377,"apropos",9.89
+2019-09-14,"1cetmyiwyquw6p8t8bqhncb562l",zw s57e86lt,22.56,7499,"update-perl-sax-parsers",61.42
+2022-09-20," id2abzprcgmicx60noac1ih99q",zw s57e86lt,9.00,2038,"vmware-alias-import",109.83
+2021-06-08,"l6hgr1liju0sn651bn1lwkdm0h",zw s57e86lt,50.34,4818,"pbmtomda",52.68
+2024-06-21,"n 08cj1qvexcfafqdstxrn0m1",zw s57e86lt,48.22,5510,"nick2ldif",100.49
+2019-01-27," 2o1k7yn80ujxos6mqpuw",zw s57e86lt,80.32,5395,"netkit-rcp",54.08
+2019-05-19,"cigfzdqvqwbo99i9pxr57rtkim",zw s57e86lt,18.83,5912,"mpg123-jack",105.11
+2019-02-07,"shyq7rqq9t5q8xike2u",zw s57e86lt,9.12,2676,"pvbatch3.10",65.21
+2020-03-24,"kx2",zw s57e86lt,110.62,821,"mtype",103.73
+2024-07-17,"shyq7rqq9t5q8xike2u",zw s57e86lt,97.42,2897,"i686-linux-gnu-pkg-config",58.35
+2024-07-07,"kx2",zw s57e86lt,23.99,9475,"perl5.34-x86_64-linux-gnu",105.47
+2018-01-01,"mq4w6bvb9vfyyf5w1dewcr",zw s57e86lt,86.75,5187,"ppmqvga",118.08
+2021-07-17,"1xnkztovzfqrpm",zw s57e86lt,70.33,1948,"zoom",119.98
+2020-12-05," 2o1k7yn80ujxos6mqpuw",zw s57e86lt,19.07,427,"gpgtar",79.35
+2021-11-23,"q1gjgnk2rbvt9tiij76cctma 7j5",zw s57e86lt,72.99,9954,"gnuplot-qt",50.16
+2024-06-27," id2abzprcgmicx60noac1ih99q",zw s57e86lt,73.23,9718,"bmptoppm",23.84

@@ -1,0 +1,83 @@
+Rental History for Bethany Shields:
+Rental 1:
+1980-03-15 to 1980-12-01
+Vehicle: Subaru A-Class - 6MU4Y43DHJBB6231M
+Miles Traveled: 25.69
+Rating: 4.00
+Customer Fee: 86.58
+
+Rental 2:
+1980-12-16 to 1982-07-27
+Vehicle: GMC Civic - LXULJQAU3FUI5IHSL
+Miles Traveled: 73.65
+Rating: 0.80
+Customer Fee: 35.42
+
+Rental 3:
+1981-12-10 to 1982-11-14
+Vehicle: Volvo Avalon - RYM0YDBI1JXVCAOQB
+Miles Traveled: 54.84
+Rating: 0.30
+Customer Fee: 97.78
+
+Rental 4:
+1980-10-27 to 1981-06-16
+Vehicle: Kia Bolt EUV - GC0ICZZEFF4Q3M3C5
+Miles Traveled: 78.99
+Rating: 4.50
+Customer Fee: 55.47
+
+Rental 5:
+1981-02-16 to 1984-01-29
+Vehicle: Nissan Altima - 3CLCLA75V9MV6559F
+Miles Traveled: 21.76
+Rating: 6.50
+Customer Fee: 72.62
+
+Rental 6:
+1982-03-29 to 1982-06-29
+Vehicle: Mercedes-Benz Bronco - A8F8298QIQ9DS4R5K
+Miles Traveled: 1.55
+Rating: 7.40
+Customer Fee: 36.83
+
+Rental 7:
+1980-09-08 to 1983-12-10
+Vehicle: Jeep A5 - 5QAQOB2L06T5YK8YJ
+Miles Traveled: 78.35
+Rating: 2.60
+Customer Fee: 63.84
+
+Rental 8:
+1980-05-09 to 1983-09-13
+Vehicle: Jeep A5 - 5QAQOB2L06T5YK8YJ
+Miles Traveled: 22.21
+Rating: 2.70
+Customer Fee: 65.50
+
+Rental 9:
+1984-11-08 to 1984-11-23
+Vehicle: GMC Civic - LXULJQAU3FUI5IHSL
+Miles Traveled: 99.52
+Rating: 0.70
+Customer Fee: 94.65
+
+Rental 10:
+1982-12-26 to 1984-01-03
+Vehicle: GMC Civic - LXULJQAU3FUI5IHSL
+Miles Traveled: 17.56
+Rating: 1.80
+Customer Fee: 77.23
+
+Rental 11:
+1982-05-07 to 1984-10-17
+Vehicle: Volvo Avalon - RYM0YDBI1JXVCAOQB
+Miles Traveled: 49.06
+Rating: 4.10
+Customer Fee: 52.92
+
+Overall Summary:
+Total Rentals: 11
+Total Miles Traveled: 523.18
+Total Customer Fees: 738.84
+Most Commonly Rented Vehicle: GMC Civic

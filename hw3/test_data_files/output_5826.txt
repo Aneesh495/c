@@ -1,0 +1,56 @@
+Rental History for Tyrone Jerde:
+
+Rental 1:
+1980-04-03 to 1981-05-17
+Vehicle: Lamborghini Cayenne Coupe - 974CVZRJKVUMD77GY
+Miles Traveled: 56.88
+Rating: 8.00
+Customer Fee: 46.54
+
+Rental 2:
+1980-09-25 to 1983-11-04
+Vehicle: Volvo Altima - CGMHD3A9J3H40WKC9
+Miles Traveled: 55.92
+Rating: 4.40
+Customer Fee: 39.87
+
+Rental 3:
+1980-03-07 to 1983-09-20
+Vehicle: Ford A6 allroad - FB77QHWVILJ7C6XH6
+Miles Traveled: 76.04
+Rating: 6.50
+Customer Fee: 91.76
+
+Rental 4:
+1981-11-02 to 1984-04-16
+Vehicle: Toyota Cayenne Coupe - BAGDS54CJ457PEID9
+Miles Traveled: 5.02
+Rating: 6.70
+Customer Fee: 46.34
+
+Rental 5:
+1981-02-24 to 1981-03-25
+Vehicle: Volvo Altima - CGMHD3A9J3H40WKC9
+Miles Traveled: 97.12
+Rating: 8.20
+Customer Fee: 73.49
+
+Rental 6:
+1981-05-29 to 1982-05-09
+Vehicle: Ford Civic Type R - J4GE19Z3KJCX2D0O3
+Miles Traveled: 32.74
+Rating: 0.20
+Customer Fee: 1.23
+
+Rental 7:
+1983-10-19 to 1984-02-18
+Vehicle: Ford Civic Type R - J4GE19Z3KJCX2D0O3
+Miles Traveled: 56.32
+Rating: 4.00
+Customer Fee: 48.00
+
+Overall Summary:
+Total Rentals: 7
+Total Miles Traveled: 380.04
+Total Customer Fees: 347.23
+Most Commonly Rented Vehicle: Volvo Altima

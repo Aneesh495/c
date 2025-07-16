@@ -1,0 +1,48 @@
+Rental History for Calvin Parisian:
+Rental 1:
+1982-02-30 to 1984-07-12
+Vehicle: Nissan Accord - LA34SH1GTDAWD8C1T
+Miles Traveled: 61.83
+Rating: 5.70
+Customer Fee: 15.45
+
+Rental 2:
+1980-11-29 to 1983-02-24
+Vehicle: Lamborghini Bolt EUV - 13QG4B33E14TI3W9O
+Miles Traveled: 9.25
+Rating: 4.50
+Customer Fee: 22.44
+
+Rental 3:
+1981-02-07 to 1983-08-01
+Vehicle: Porsche Bentayga - 5449XRZKSEI228M8U
+Miles Traveled: 47.19
+Rating: 6.10
+Customer Fee: 81.36
+
+Rental 4:
+1983-08-07 to 1984-10-24
+Vehicle: Lamborghini Aventador - 4HVUE85A1XV8M6YKW
+Miles Traveled: 18.31
+Rating: 9.10
+Customer Fee: 43.50
+
+Rental 5:
+1980-03-23 to 1984-11-23
+Vehicle: Chevrolet Ascent - 02Z6D6VQEPKEOXLF8
+Miles Traveled: 5.10
+Rating: 3.80
+Customer Fee: 38.40
+
+Rental 6:
+1981-12-06 to 1983-07-28
+Vehicle: Bentley Camaro - P2LY36ZV0CVP25JPL
+Miles Traveled: 7.82
+Rating: 0.10
+Customer Fee: 55.70
+
+Overall Summary:
+Total Rentals: 6
+Total Miles Traveled: 149.50
+Total Customer Fees: 256.85
+Most Commonly Rented Vehicle: Nissan Accord

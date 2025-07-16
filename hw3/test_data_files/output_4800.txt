@@ -1,0 +1,83 @@
+Rental History for Audrey Rice:
+Rental 1:
+1983-02-06 to 1983-05-30
+Vehicle: Dodge A7 - R0720V4ULXPMXCLPK
+Miles Traveled: 78.19
+Rating: 7.30
+Customer Fee: 82.97
+
+Rental 2:
+1982-09-16 to 1983-07-30
+Vehicle: Kia Bentayga - XPG1AFETJPOYQ8OW3
+Miles Traveled: 27.70
+Rating: 0.00
+Customer Fee: 77.31
+
+Rental 3:
+1981-07-27 to 1982-09-27
+Vehicle: Lamborghini A7 - P1HOET3R142QKWSOF
+Miles Traveled: 27.87
+Rating: 7.80
+Customer Fee: 41.93
+
+Rental 4:
+1980-10-10 to 1984-05-09
+Vehicle: Jeep Altima - 121C8YP0JUTIG1B9G
+Miles Traveled: 12.35
+Rating: 2.50
+Customer Fee: 85.81
+
+Rental 5:
+1980-02-19 to 1982-02-19
+Vehicle: Jeep Altima - 121C8YP0JUTIG1B9G
+Miles Traveled: 34.79
+Rating: 9.60
+Customer Fee: 49.42
+
+Rental 6:
+1981-06-01 to 1982-11-27
+Vehicle: Bentley Arteon - 6VPTL7KQ4BSXG3JX5
+Miles Traveled: 66.64
+Rating: 0.10
+Customer Fee: 86.58
+
+Rental 7:
+1982-08-26 to 1983-07-01
+Vehicle: Jeep Altima - 121C8YP0JUTIG1B9G
+Miles Traveled: 2.12
+Rating: 0.50
+Customer Fee: 96.21
+
+Rental 8:
+1983-05-27 to 1983-07-14
+Vehicle: Volkswagen Bronco Sport - 2S5B2HP0Q2ZI1W0CG
+Miles Traveled: 99.98
+Rating: 6.90
+Customer Fee: 17.10
+
+Rental 9:
+1980-03-26 to 1981-10-02
+Vehicle: Bentley Arteon - 6VPTL7KQ4BSXG3JX5
+Miles Traveled: 42.45
+Rating: 5.90
+Customer Fee: 15.91
+
+Rental 10:
+1980-02-08 to 1982-03-06
+Vehicle: Kia Bentayga - XPG1AFETJPOYQ8OW3
+Miles Traveled: 3.51
+Rating: 7.00
+Customer Fee: 4.33
+
+Rental 11:
+1982-02-26 to 1982-11-21
+Vehicle: Kia Bentayga - XPG1AFETJPOYQ8OW3
+Miles Traveled: 94.05
+Rating: 8.00
+Customer Fee: 53.17
+
+Overall Summary:
+Total Rentals: 11
+Total Miles Traveled: 489.65
+Total Customer Fees: 610.74
+Most Commonly Rented Vehicle: Kia Bentayga

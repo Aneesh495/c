@@ -1,0 +1,10 @@
+Lab: j5f80e jwfsphb2iymv9n6ddek5yz
+Start date: 2004-01-30
+End date: 2009-03-27
+Total logins: 1
+Total CPU usage (hours): 0.86
+Average CPU usage per login (minutes): 51.42
+Processes executed: 8644
+Efficiency score: -1453105.01
+Programs used:
+aarch64-linux-gnu-gcc-ar-10

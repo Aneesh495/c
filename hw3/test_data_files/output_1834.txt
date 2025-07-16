@@ -1,0 +1,35 @@
+Rental History for Guadalupe Brown-Turner:
+
+Rental 1:
+1981-03-03 to 1984-05-17
+Vehicle: Ford Camry - ROWPLTM0XPJ5CWLY3
+Miles Traveled: 67.14
+Rating: 9.10
+Customer Fee: 59.84
+
+Rental 2:
+1982-04-29 to 1984-12-02
+Vehicle: Volvo A-Class - ICI8T175B2UWXW8WY
+Miles Traveled: 49.03
+Rating: 0.90
+Customer Fee: 42.28
+
+Rental 3:
+1981-03-08 to 1982-06-23
+Vehicle: Audi A-Class - JG1EH60U2Y08UWUKZ
+Miles Traveled: 22.50
+Rating: 3.20
+Customer Fee: 35.72
+
+Rental 4:
+1982-02-02 to 1982-04-15
+Vehicle: Chevrolet Ascent - 0A3USD06P0KZ0YUJ8
+Miles Traveled: 69.49
+Rating: 2.60
+Customer Fee: 92.75
+
+Overall Summary:
+Total Rentals: 4
+Total Miles Traveled: 208.16
+Total Customer Fees: 230.59
+Most Commonly Rented Vehicle: Ford Camry

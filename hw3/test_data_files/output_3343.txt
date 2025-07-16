@@ -1,0 +1,49 @@
+Rental History for Deborah Kessler:
+
+Rental 1:
+1981-04-10 to 1984-08-01
+Vehicle: GMC A3 - POK2X8TVR4JB0IF03
+Miles Traveled: 91.38
+Rating: 6.70
+Customer Fee: 88.02
+
+Rental 2:
+1980-04-09 to 1982-08-19
+Vehicle: Volkswagen Avalon Hybrid - J5XDAU27VRX4952I7
+Miles Traveled: 41.86
+Rating: 6.20
+Customer Fee: 95.56
+
+Rental 3:
+1981-06-14 to 1982-03-15
+Vehicle: Nissan Aviator - VJ58YHO0RF9366QGW
+Miles Traveled: 30.00
+Rating: 2.00
+Customer Fee: 53.86
+
+Rental 4:
+1980-08-01 to 1982-11-22
+Vehicle: Audi Bolt EUV - XSRTM7Z9X7ESS0GDG
+Miles Traveled: 96.86
+Rating: 7.50
+Customer Fee: 50.66
+
+Rental 5:
+1980-03-30 to 1984-05-08
+Vehicle: Hyundai Canyon Crew Cab - B6T0BJU84Y8HOULA5
+Miles Traveled: 26.97
+Rating: 7.50
+Customer Fee: 81.98
+
+Rental 6:
+1980-01-27 to 1984-06-17
+Vehicle: Honda Atlas Cross Sport - IFHVK1ETDGJLM8KP9
+Miles Traveled: 8.23
+Rating: 3.90
+Customer Fee: 82.61
+
+Overall Summary:
+Total Rentals: 6
+Total Miles Traveled: 295.30
+Total Customer Fees: 452.69
+Most Commonly Rented Vehicle: GMC A3

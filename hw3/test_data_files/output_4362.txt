@@ -1,0 +1,76 @@
+Rental History for Angie Spinka:
+Rental 1:
+1982-02-30 to 1982-09-12
+Vehicle: Porsche A-Class - HIB7XQ4UKKUI5DLZ0
+Miles Traveled: 25.00
+Rating: 9.00
+Customer Fee: 79.27
+
+Rental 2:
+1981-09-08 to 1983-04-26
+Vehicle: Ford Canyon Crew Cab - OR0RIO3W6T0R07HEK
+Miles Traveled: 31.69
+Rating: 7.20
+Customer Fee: 11.12
+
+Rental 3:
+1981-08-17 to 1984-09-10
+Vehicle: Ford Cayenne Coupe - 5D4RM5JZZCR9C4B0B
+Miles Traveled: 89.38
+Rating: 0.40
+Customer Fee: 83.43
+
+Rental 4:
+1983-05-24 to 1984-08-18
+Vehicle: Lamborghini A6 - WEGZ7D5WCP7JQIHMG
+Miles Traveled: 8.58
+Rating: 9.90
+Customer Fee: 52.25
+
+Rental 5:
+1980-06-03 to 1983-10-24
+Vehicle: Porsche CLA - U1057ZRIYRJO6V4D9
+Miles Traveled: 43.49
+Rating: 0.10
+Customer Fee: 13.94
+
+Rental 6:
+1983-01-08 to 1984-02-16
+Vehicle: Ford Cayenne Coupe - 5D4RM5JZZCR9C4B0B
+Miles Traveled: 1.45
+Rating: 3.50
+Customer Fee: 73.21
+
+Rental 7:
+1980-02-20 to 1983-06-28
+Vehicle: Toyota Clarity Plug-in Hybrid - 9CMC3ISBPYGP13U4Z
+Miles Traveled: 10.93
+Rating: 4.60
+Customer Fee: 68.89
+
+Rental 8:
+1980-04-22 to 1982-09-13
+Vehicle: Lamborghini A6 - WEGZ7D5WCP7JQIHMG
+Miles Traveled: 2.45
+Rating: 7.40
+Customer Fee: 10.81
+
+Rental 9:
+1981-03-07 to 1983-02-06
+Vehicle: Volvo A4 allroad - G1MW78IWPODZR4EVB
+Miles Traveled: 69.87
+Rating: 7.20
+Customer Fee: 66.02
+
+Rental 10:
+1980-10-03 to 1981-06-11
+Vehicle: Porsche A-Class - HIB7XQ4UKKUI5DLZ0
+Miles Traveled: 91.63
+Rating: 6.20
+Customer Fee: 98.02
+
+Overall Summary:
+Total Rentals: 10
+Total Miles Traveled: 374.47
+Total Customer Fees: 556.96
+Most Commonly Rented Vehicle: Porsche A-Class

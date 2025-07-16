@@ -1,0 +1,69 @@
+Rental History for Edna Schimmel:
+Rental 1:
+1980-10-28 to 1982-11-22
+Vehicle: GMC Aviator - 6MICE1A339ZHWQH0A
+Miles Traveled: 26.04
+Rating: 3.70
+Customer Fee: 64.84
+
+Rental 2:
+1980-10-30 to 1981-01-30
+Vehicle: GMC Aviator - 6MICE1A339ZHWQH0A
+Miles Traveled: 34.51
+Rating: 3.10
+Customer Fee: 69.66
+
+Rental 3:
+1980-04-06 to 1980-10-27
+Vehicle: Nissan Accord - VD7CU8FIIW8ECICVK
+Miles Traveled: 89.62
+Rating: 4.20
+Customer Fee: 57.87
+
+Rental 4:
+1980-02-05 to 1981-08-23
+Vehicle: GMC Avalon Hybrid - C0Q8DQ5BYHDWFQYDM
+Miles Traveled: 5.13
+Rating: 1.40
+Customer Fee: 10.75
+
+Rental 5:
+1982-11-04 to 1984-04-17
+Vehicle: Ford Armada - LWS8PZ72GOUR5GCLB
+Miles Traveled: 73.26
+Rating: 0.90
+Customer Fee: 63.74
+
+Rental 6:
+1982-06-03 to 1984-09-27
+Vehicle: GMC Aviator - 6MICE1A339ZHWQH0A
+Miles Traveled: 95.43
+Rating: 1.20
+Customer Fee: 12.16
+
+Rental 7:
+1983-03-04 to 1984-03-08
+Vehicle: Volkswagen Accord Hybrid - WWBCWTLO0HXXZB2JT
+Miles Traveled: 35.72
+Rating: 4.50
+Customer Fee: 71.27
+
+Rental 8:
+1982-10-15 to 1984-04-25
+Vehicle: Audi A3 - LFCEVQLM3XA4T3Y89
+Miles Traveled: 32.27
+Rating: 7.10
+Customer Fee: 47.51
+
+Rental 9:
+1980-04-21 to 1982-04-09
+Vehicle: Hyundai A6 allroad - Z626CGGDRPILEASJR
+Miles Traveled: 62.29
+Rating: 5.80
+Customer Fee: 4.18
+
+Overall Summary:
+Total Rentals: 9
+Total Miles Traveled: 454.27
+Total Customer Fees: 401.98
+Most Commonly Rented Vehicle: GMC Aviator

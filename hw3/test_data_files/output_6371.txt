@@ -1,0 +1,91 @@
+Rental History for Terri Hoeger:
+
+Rental 1:
+1980-01-03 to 1980-10-27
+Vehicle: Volvo Clarity Fuel Cell - 1C9LR77RU9JJ3EBSA
+Miles Traveled: 20.28
+Rating: 2.70
+Customer Fee: 62.69
+
+Rental 2:
+1981-03-26 to 1983-04-11
+Vehicle: Chevrolet Charger - 9PHZ8Z4ITMZBEBJ8S
+Miles Traveled: 38.17
+Rating: 2.30
+Customer Fee: 54.59
+
+Rental 3:
+1980-08-06 to 1982-01-18
+Vehicle: Honda A7 - OS62Z7TIUG3YOE6IY
+Miles Traveled: 73.86
+Rating: 1.90
+Customer Fee: 58.51
+
+Rental 4:
+1982-06-02 to 1982-10-18
+Vehicle: Chevrolet Charger - 9PHZ8Z4ITMZBEBJ8S
+Miles Traveled: 58.82
+Rating: 5.80
+Customer Fee: 93.99
+
+Rental 5:
+1981-09-16 to 1982-06-13
+Vehicle: Ford A3 - Z8Z5B1LOWOXZHUSFY
+Miles Traveled: 24.31
+Rating: 8.20
+Customer Fee: 6.53
+
+Rental 6:
+1980-05-13 to 1981-03-19
+Vehicle: Dodge Bolt EV - V3LZPGV8JILLFAFTC
+Miles Traveled: 72.00
+Rating: 5.10
+Customer Fee: 2.81
+
+Rental 7:
+1982-04-06 to 1983-02-08
+Vehicle: Volkswagen Cherokee - TRM7QQCJQ2BSXWR6F
+Miles Traveled: 65.93
+Rating: 2.50
+Customer Fee: 30.16
+
+Rental 8:
+1983-11-06 to 1984-09-10
+Vehicle: Audi Cayenne - 89HSB40C3C77AZE5Q
+Miles Traveled: 74.97
+Rating: 0.60
+Customer Fee: 17.87
+
+Rental 9:
+1980-06-27 to 1982-04-07
+Vehicle: Porsche BRZ - D94I5RUF9BGRHMY3A
+Miles Traveled: 58.38
+Rating: 0.00
+Customer Fee: 79.53
+
+Rental 10:
+1982-07-22 to 1982-11-24
+Vehicle: Volvo Clarity Fuel Cell - 1C9LR77RU9JJ3EBSA
+Miles Traveled: 74.45
+Rating: 3.70
+Customer Fee: 81.86
+
+Rental 11:
+1982-04-30 to 1984-01-18
+Vehicle: Volvo Clarity Fuel Cell - 1C9LR77RU9JJ3EBSA
+Miles Traveled: 94.67
+Rating: 4.50
+Customer Fee: 94.87
+
+Rental 12:
+1981-12-20 to 1983-09-21
+Vehicle: Lincoln Clarity Plug-in Hybrid - RVFCTVJZ1CVY4EZ1F
+Miles Traveled: 5.67
+Rating: 3.80
+Customer Fee: 91.73
+
+Overall Summary:
+Total Rentals: 12
+Total Miles Traveled: 661.51
+Total Customer Fees: 675.14
+Most Commonly Rented Vehicle: Volvo Clarity Fuel Cell

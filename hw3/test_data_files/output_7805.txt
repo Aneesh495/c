@@ -1,0 +1,62 @@
+Rental History for Wendy Kuhn-Jenkins:
+Rental 1:
+1981-11-05 to 1983-10-13
+Vehicle: Volkswagen Avalon Hybrid - 5Y19IS40ZU07KKP6U
+Miles Traveled: 63.79
+Rating: 3.50
+Customer Fee: 10.70
+
+Rental 2:
+1982-03-15 to 1983-09-26
+Vehicle: Nissan Bronco Sport - A7ILTHMWFYZT41V2S
+Miles Traveled: 22.09
+Rating: 0.30
+Customer Fee: 52.06
+
+Rental 3:
+1983-07-25 to 1984-06-22
+Vehicle: Dodge Carnival - FZ0PXQST1UZV669XY
+Miles Traveled: 35.12
+Rating: 8.70
+Customer Fee: 55.11
+
+Rental 4:
+1981-07-11 to 1983-05-14
+Vehicle: Porsche Cadenza - 620GH7VE27GWGD8FF
+Miles Traveled: 75.92
+Rating: 10.00
+Customer Fee: 8.18
+
+Rental 5:
+1981-02-16 to 1984-09-03
+Vehicle: Audi Armada - 2BVOLAI6LVSUD2WZJ
+Miles Traveled: 99.21
+Rating: 9.90
+Customer Fee: 96.71
+
+Rental 6:
+1982-07-02 to 1984-09-11
+Vehicle: Lincoln Aventador - F04R2HPI7ZY09Q8C8
+Miles Traveled: 64.61
+Rating: 8.30
+Customer Fee: 91.38
+
+Rental 7:
+1980-09-14 to 1983-09-06
+Vehicle: GMC Camry Hybrid - RQDADF7DRM2L0KWAD
+Miles Traveled: 90.91
+Rating: 5.70
+Customer Fee: 1.21
+
+Rental 8:
+1980-06-11 to 1984-01-30
+Vehicle: Chevrolet Camry Hybrid - 6WH9Z409XD59YQOBT
+Miles Traveled: 59.31
+Rating: 4.90
+Customer Fee: 93.19
+
+Overall Summary:
+Total Rentals: 8
+Total Miles Traveled: 510.96
+Total Customer Fees: 408.54
+Most Commonly Rented Vehicle: Volkswagen Avalon Hybrid

@@ -1,0 +1,76 @@
+Rental History for Megan Jerde:
+Rental 1:
+1980-10-11 to 1984-02-15
+Vehicle: Kia Aviator - DBRSM4DK1IJKRBHJG
+Miles Traveled: 21.20
+Rating: 2.00
+Customer Fee: 85.52
+
+Rental 2:
+1980-08-20 to 1984-08-26
+Vehicle: Volvo Charger - VCD20GZWM7FDP0OI9
+Miles Traveled: 89.96
+Rating: 4.90
+Customer Fee: 56.26
+
+Rental 3:
+1980-01-27 to 1982-11-17
+Vehicle: Toyota Civic - OKFI9WMFP3J7DY2P4
+Miles Traveled: 56.17
+Rating: 0.60
+Customer Fee: 60.34
+
+Rental 4:
+1981-09-20 to 1984-05-02
+Vehicle: Kia Aviator - DBRSM4DK1IJKRBHJG
+Miles Traveled: 91.71
+Rating: 7.70
+Customer Fee: 66.78
+
+Rental 5:
+1980-07-17 to 1981-10-09
+Vehicle: Kia Aviator - DBRSM4DK1IJKRBHJG
+Miles Traveled: 80.50
+Rating: 4.10
+Customer Fee: 50.68
+
+Rental 6:
+1982-11-16 to 1983-12-17
+Vehicle: Toyota Civic - OKFI9WMFP3J7DY2P4
+Miles Traveled: 94.82
+Rating: 6.60
+Customer Fee: 35.01
+
+Rental 7:
+1980-07-21 to 1982-06-05
+Vehicle: Volvo Charger - VCD20GZWM7FDP0OI9
+Miles Traveled: 17.91
+Rating: 8.90
+Customer Fee: 94.87
+
+Rental 8:
+1980-08-29 to 1982-01-06
+Vehicle: Kia Avalon Hybrid - 1MC12PP1689RKLDK9
+Miles Traveled: 42.91
+Rating: 2.50
+Customer Fee: 44.79
+
+Rental 9:
+1980-12-27 to 1981-02-18
+Vehicle: Kia Aviator - DBRSM4DK1IJKRBHJG
+Miles Traveled: 67.25
+Rating: 7.00
+Customer Fee: 27.45
+
+Rental 10:
+1983-12-03 to 1984-10-03
+Vehicle: Audi Ariya - PGQ85XHUBXCQBJMHH
+Miles Traveled: 25.89
+Rating: 1.00
+Customer Fee: 23.78
+
+Overall Summary:
+Total Rentals: 10
+Total Miles Traveled: 588.32
+Total Customer Fees: 545.48
+Most Commonly Rented Vehicle: Kia Aviator

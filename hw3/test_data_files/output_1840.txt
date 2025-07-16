@@ -1,0 +1,55 @@
+Rental History for Karl Stroman:
+Rental 1:
+1982-05-25 to 1984-12-14
+Vehicle: Ford Arteon - KXEMWK9HSH2SUTAEA
+Miles Traveled: 28.26
+Rating: 4.40
+Customer Fee: 78.91
+
+Rental 2:
+1980-08-18 to 1984-04-02
+Vehicle: Kia Armada - 44FTYCS3ZR0LK9Z2J
+Miles Traveled: 19.90
+Rating: 0.30
+Customer Fee: 47.11
+
+Rental 3:
+1983-04-30 to 1984-09-22
+Vehicle: Chevrolet Canyon Extended Cab - VOCAUQMWY0G010GWW
+Miles Traveled: 53.47
+Rating: 7.90
+Customer Fee: 47.91
+
+Rental 4:
+1980-04-10 to 1983-06-15
+Vehicle: Chevrolet Canyon Extended Cab - VOCAUQMWY0G010GWW
+Miles Traveled: 7.76
+Rating: 9.70
+Customer Fee: 60.47
+
+Rental 5:
+1980-05-26 to 1981-03-03
+Vehicle: Nissan C-Class - SG3W8WZ0PA7DOKLKB
+Miles Traveled: 3.57
+Rating: 6.10
+Customer Fee: 82.70
+
+Rental 6:
+1980-06-17 to 1983-02-19
+Vehicle: Lamborghini A-Class - WY9H0U1ETFKF3PS2C
+Miles Traveled: 37.65
+Rating: 6.90
+Customer Fee: 16.34
+
+Rental 7:
+1984-09-30 to 1984-11-05
+Vehicle: Bentley Avalon - YMRSVFBJZI8JWLJS4
+Miles Traveled: 34.04
+Rating: 1.10
+Customer Fee: 9.99
+
+Overall Summary:
+Total Rentals: 7
+Total Miles Traveled: 184.65
+Total Customer Fees: 343.43
+Most Commonly Rented Vehicle: Chevrolet Canyon Extended Cab

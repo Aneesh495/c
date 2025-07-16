@@ -1,0 +1,105 @@
+Rental History for Gary Langworth:
+
+Rental 1:
+1982-02-18 to 1982-10-24
+Vehicle: Toyota Cayenne Coupe - 3GI14OS41T1MXO4ZC
+Miles Traveled: 33.61
+Rating: 1.80
+Customer Fee: 33.76
+
+Rental 2:
+1982-01-18 to 1982-06-07
+Vehicle: Bentley Canyon Extended Cab - 9OFQI407FYK8WWEPY
+Miles Traveled: 94.59
+Rating: 0.80
+Customer Fee: 5.35
+
+Rental 3:
+1983-02-18 to 1984-02-21
+Vehicle: Subaru Bentayga - 216RGBX5CG6DSU9UZ
+Miles Traveled: 73.93
+Rating: 6.80
+Customer Fee: 91.72
+
+Rental 4:
+1980-09-06 to 1982-05-18
+Vehicle: Porsche A7 - 5ZJTUK1RK2140E4EQ
+Miles Traveled: 75.77
+Rating: 9.70
+Customer Fee: 75.34
+
+Rental 5:
+1982-08-19 to 1983-05-16
+Vehicle: Ford Arteon - X8K9X5YHOCIIETDYF
+Miles Traveled: 7.40
+Rating: 0.20
+Customer Fee: 24.88
+
+Rental 6:
+1983-05-27 to 1984-01-23
+Vehicle: Toyota Cayenne Coupe - 3GI14OS41T1MXO4ZC
+Miles Traveled: 25.80
+Rating: 9.80
+Customer Fee: 60.28
+
+Rental 7:
+1980-08-29 to 1982-06-06
+Vehicle: Honda Civic - 29064C69UKCE4XYPZ
+Miles Traveled: 43.04
+Rating: 6.20
+Customer Fee: 93.79
+
+Rental 8:
+1980-07-20 to 1980-10-10
+Vehicle: Honda Bentayga - B0PDYHDS9XQCF14KR
+Miles Traveled: 31.48
+Rating: 9.70
+Customer Fee: 2.86
+
+Rental 9:
+1982-05-10 to 1983-10-26
+Vehicle: Subaru Bolt EV - I6YKT5F0P0RKT2ESR
+Miles Traveled: 49.24
+Rating: 8.50
+Customer Fee: 32.29
+
+Rental 10:
+1981-03-13 to 1982-04-06
+Vehicle: Toyota Cayenne Coupe - 3GI14OS41T1MXO4ZC
+Miles Traveled: 9.69
+Rating: 0.50
+Customer Fee: 64.98
+
+Rental 11:
+1982-07-11 to 1982-10-14
+Vehicle: GMC Civic Type R - 41MCBTAMQ9XIYSY67
+Miles Traveled: 62.78
+Rating: 0.50
+Customer Fee: 55.54
+
+Rental 12:
+1980-11-27 to 1984-01-23
+Vehicle: Toyota Cayenne Coupe - 3GI14OS41T1MXO4ZC
+Miles Traveled: 54.64
+Rating: 3.20
+Customer Fee: 92.25
+
+Rental 13:
+1980-02-13 to 1982-11-23
+Vehicle: Volvo A4 - YRKLZXEXLQ47ZQGHK
+Miles Traveled: 92.29
+Rating: 3.50
+Customer Fee: 97.72
+
+Rental 14:
+1982-02-14 to 1984-07-16
+Vehicle: Honda Bentayga - B0PDYHDS9XQCF14KR
+Miles Traveled: 28.65
+Rating: 2.40
+Customer Fee: 16.53
+
+Overall Summary:
+Total Rentals: 14
+Total Miles Traveled: 682.91
+Total Customer Fees: 747.29
+Most Commonly Rented Vehicle: Toyota Cayenne Coupe

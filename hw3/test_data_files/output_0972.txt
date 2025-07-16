@@ -1,0 +1,139 @@
+Rental History for Brittany Aufderhar:
+Rental 1:
+1982-08-06 to 1983-03-29
+Vehicle: Dodge Avalon Hybrid - S6VID0GH8WH79TVX6
+Miles Traveled: 74.41
+Rating: 3.90
+Customer Fee: 12.02
+
+Rental 2:
+1983-08-30 to 1983-12-17
+Vehicle: Nissan C40 Recharge - BM80I5XD74LMHYWSH
+Miles Traveled: 96.90
+Rating: 5.70
+Customer Fee: 17.33
+
+Rental 3:
+1982-10-11 to 1984-01-10
+Vehicle: GMC Charger - 3THT41KB70IFV2SIF
+Miles Traveled: 78.07
+Rating: 9.40
+Customer Fee: 28.36
+
+Rental 4:
+1982-02-07 to 1984-04-05
+Vehicle: Hyundai Aventador - COORVHB0BCKAPKG37
+Miles Traveled: 78.44
+Rating: 1.30
+Customer Fee: 79.31
+
+Rental 5:
+1981-04-13 to 1983-01-17
+Vehicle: Dodge Avalon Hybrid - S6VID0GH8WH79TVX6
+Miles Traveled: 98.87
+Rating: 1.10
+Customer Fee: 64.95
+
+Rental 6:
+1982-01-12 to 1983-05-27
+Vehicle: Dodge Avalon Hybrid - S6VID0GH8WH79TVX6
+Miles Traveled: 46.50
+Rating: 2.90
+Customer Fee: 60.50
+
+Rental 7:
+1981-07-17 to 1982-02-16
+Vehicle: Porsche Bronco - X54XQQ7K5ES9ABQF2
+Miles Traveled: 2.83
+Rating: 1.20
+Customer Fee: 9.71
+
+Rental 8:
+1983-11-20 to 1984-10-11
+Vehicle: Volkswagen Accord Hybrid - XALZZ0FHBPHEDH5TL
+Miles Traveled: 69.47
+Rating: 8.30
+Customer Fee: 42.07
+
+Rental 9:
+1982-04-20 to 1982-07-17
+Vehicle: Volvo C40 Recharge - T8EIO2DXI71HHDG6V
+Miles Traveled: 92.36
+Rating: 3.90
+Customer Fee: 28.77
+
+Rental 10:
+1980-03-02 to 1984-10-29
+Vehicle: Porsche Avalon Hybrid - OC7VFPQDCD02R7HY7
+Miles Traveled: 29.14
+Rating: 8.30
+Customer Fee: 9.03
+
+Rental 11:
+1980-08-11 to 1984-09-16
+Vehicle: Subaru Camaro - XKB0LSEPWY1ZR61K5
+Miles Traveled: 89.60
+Rating: 1.90
+Customer Fee: 41.62
+
+Rental 12:
+1980-10-26 to 1982-07-20
+Vehicle: Volvo C40 Recharge - T8EIO2DXI71HHDG6V
+Miles Traveled: 82.93
+Rating: 8.90
+Customer Fee: 64.22
+
+Rental 13:
+1980-08-19 to 1981-06-12
+Vehicle: Volkswagen Accord Hybrid - XALZZ0FHBPHEDH5TL
+Miles Traveled: 44.52
+Rating: 2.20
+Customer Fee: 71.33
+
+Rental 14:
+1980-05-21 to 1980-07-25
+Vehicle: Dodge Avalon - QOM79T2WGL6ZT4JW3
+Miles Traveled: 80.85
+Rating: 9.00
+Customer Fee: 17.03
+
+Rental 15:
+1980-12-25 to 1982-01-30
+Vehicle: Porsche Avalon Hybrid - OC7VFPQDCD02R7HY7
+Miles Traveled: 3.24
+Rating: 5.80
+Customer Fee: 75.26
+
+Rental 16:
+1982-07-26 to 1983-02-16
+Vehicle: Volvo C40 Recharge - T8EIO2DXI71HHDG6V
+Miles Traveled: 80.85
+Rating: 10.00
+Customer Fee: 51.20
+
+Rental 17:
+1982-08-29 to 1984-02-24
+Vehicle: Hyundai Aventador - COORVHB0BCKAPKG37
+Miles Traveled: 79.38
+Rating: 6.80
+Customer Fee: 60.95
+
+Rental 18:
+1982-07-12 to 1984-05-08
+Vehicle: Volvo C40 Recharge - T8EIO2DXI71HHDG6V
+Miles Traveled: 3.63
+Rating: 3.20
+Customer Fee: 9.94
+
+Rental 19:
+1980-07-27 to 1984-02-26
+Vehicle: Volvo C40 Recharge - T8EIO2DXI71HHDG6V
+Miles Traveled: 13.05
+Rating: 2.90
+Customer Fee: 36.37
+
+Overall Summary:
+Total Rentals: 19
+Total Miles Traveled: 1145.04
+Total Customer Fees: 779.97
+Most Commonly Rented Vehicle: Volvo C40 Recharge

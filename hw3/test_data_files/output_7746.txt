@@ -1,0 +1,112 @@
+Rental History for Wesley Pfannerstill:
+
+Rental 1:
+1981-03-24 to 1983-01-03
+Vehicle: Jeep Civic Type R - 37EHP4C7RUJQWJLJC
+Miles Traveled: 7.02
+Rating: 5.90
+Customer Fee: 88.90
+
+Rental 2:
+1984-04-07 to 1984-04-11
+Vehicle: Nissan Accord Hybrid - HGIZCDP8I7M28H3XI
+Miles Traveled: 84.42
+Rating: 7.70
+Customer Fee: 51.58
+
+Rental 3:
+1980-07-21 to 1984-06-30
+Vehicle: Volvo A5 - 9FW0KGEI4F0M355YZ
+Miles Traveled: 68.60
+Rating: 3.40
+Customer Fee: 36.95
+
+Rental 4:
+1981-01-09 to 1984-02-01
+Vehicle: Hyundai Cadenza - HK6F7T2LXEYF17L20
+Miles Traveled: 81.79
+Rating: 4.80
+Customer Fee: 12.24
+
+Rental 5:
+1980-12-21 to 1982-04-18
+Vehicle: Jeep Civic Type R - 37EHP4C7RUJQWJLJC
+Miles Traveled: 60.95
+Rating: 5.30
+Customer Fee: 4.33
+
+Rental 6:
+1981-03-03 to 1984-10-06
+Vehicle: Jeep Civic Type R - 37EHP4C7RUJQWJLJC
+Miles Traveled: 4.80
+Rating: 7.80
+Customer Fee: 51.68
+
+Rental 7:
+1980-10-01 to 1984-08-25
+Vehicle: Jeep Civic Type R - 37EHP4C7RUJQWJLJC
+Miles Traveled: 1.51
+Rating: 5.90
+Customer Fee: 93.52
+
+Rental 8:
+1981-09-02 to 1981-12-22
+Vehicle: Kia Bronco Sport - SBTBOBEBYY25PBGCG
+Miles Traveled: 49.11
+Rating: 8.00
+Customer Fee: 67.67
+
+Rental 9:
+1981-03-16 to 1983-04-21
+Vehicle: Jeep Civic Type R - 37EHP4C7RUJQWJLJC
+Miles Traveled: 58.85
+Rating: 7.60
+Customer Fee: 36.22
+
+Rental 10:
+1980-01-06 to 1983-03-26
+Vehicle: Chevrolet A4 allroad - I5PBUAS3BGGI5JGBT
+Miles Traveled: 78.62
+Rating: 4.30
+Customer Fee: 21.87
+
+Rental 11:
+1982-09-08 to 1984-07-07
+Vehicle: Kia Bolt EV - IED0GWCZ4LSM51C7F
+Miles Traveled: 70.11
+Rating: 1.50
+Customer Fee: 2.32
+
+Rental 12:
+1980-02-06 to 1983-05-24
+Vehicle: Hyundai Cadenza - HK6F7T2LXEYF17L20
+Miles Traveled: 33.66
+Rating: 8.00
+Customer Fee: 19.58
+
+Rental 13:
+1981-02-25 to 1981-12-27
+Vehicle: Nissan Accord Hybrid - HGIZCDP8I7M28H3XI
+Miles Traveled: 80.05
+Rating: 3.60
+Customer Fee: 69.15
+
+Rental 14:
+1983-10-27 to 1984-02-09
+Vehicle: Bentley Aventador - EQQ9T66YYBO1UHZW3
+Miles Traveled: 31.28
+Rating: 2.20
+Customer Fee: 18.46
+
+Rental 15:
+1980-09-18 to 1981-08-27
+Vehicle: Volvo A5 - 9FW0KGEI4F0M355YZ
+Miles Traveled: 61.93
+Rating: 2.40
+Customer Fee: 7.57
+
+Overall Summary:
+Total Rentals: 15
+Total Miles Traveled: 772.70
+Total Customer Fees: 582.04
+Most Commonly Rented Vehicle: Jeep Civic Type R
