@@ -8,8 +8,8 @@
 #include "hw9.h"
 
 #include <assert.h>
-#include <malloc.h>
 #include <math.h>
+#include <stdlib.h>
 #include <string.h>
 
 /*
